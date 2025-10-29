@@ -1,0 +1,32 @@
+# Tally PostgreSQL Connector Configuration
+
+tally:
+  host: 192.168.8.108  # Tally client 
+  port: 9000
+  company: ""  # Leave empty to use currently active company (switch to Leo Metal in Tally first)
+  timeout: 300  # 5 minutes for large data requests
+
+postgres:
+  host: localhost
+  port: 5432
+  database: tally_dbzenalystai
+  username: postgres
+  password: "2003"  # Set your PostgreSQL password (must be in quotes)
+  schema: public
+  ssl_mode: prefer
+
+sync:
+  mode: incremental  # Options: full, incremental
+  batch_size: 1000
+  parallel_tables: 3
+  from_date: auto  # Use 'auto' or specify date in YYYY-MM-DD format
+  to_date: auto    # Use 'auto' or specify date in YYYY-MM-DD format
+  truncate_on_full_sync: false
+  frequency_minutes: 0  # 0 = manual sync only
+
+app:
+  debug: false
+  log_level: INFO
+  auto_retry: true
+  max_retries: 3
+  create_schema: true

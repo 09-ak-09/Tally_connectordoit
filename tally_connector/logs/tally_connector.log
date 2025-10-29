@@ -1,0 +1,981 @@
+2025-10-25 18:39:10 | ERROR    | app.core.tally_client:send_request:41 - Cannot connect to Tally at http://localhost:9000
+2025-10-25 18:39:12 | ERROR    | app.core.tally_client:send_request:41 - Cannot connect to Tally at http://localhost:9000
+2025-10-25 18:39:14 | ERROR    | app.core.tally_client:send_request:41 - Cannot connect to Tally at http://localhost:9000
+2025-10-25 18:39:14 | ERROR    | app.core.postgres_client:initialize:60 - Failed to initialize PostgreSQL connection: unexpected error while performing authentication: Expected unicode, got int
+2025-10-25 18:41:00 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 18:41:00 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-25 18:42:06 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 18:42:06 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-25 18:58:39 | ERROR    | app.core.tally_client:send_request:47 - Error sending request to Tally: UTF-16 stream does not start with BOM
+2025-10-25 18:58:41 | ERROR    | app.core.tally_client:send_request:47 - Error sending request to Tally: UTF-16 stream does not start with BOM
+2025-10-25 18:58:43 | ERROR    | app.core.tally_client:send_request:47 - Error sending request to Tally: UTF-16 stream does not start with BOM
+2025-10-25 19:17:22 | INFO     | app.main:lifespan:17 - Starting Tally PostgreSQL Connector...
+2025-10-25 19:17:22 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 19:17:22 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 19:17:22 | INFO     | app.main:lifespan:20 - Application started successfully
+2025-10-25 19:17:22 | INFO     | app.main:lifespan:28 - Shutting down Tally PostgreSQL Connector...
+2025-10-25 19:17:22 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-25 19:17:22 | INFO     | app.core.sync_engine:shutdown:54 - Sync engine shutdown
+2025-10-25 19:17:22 | INFO     | app.main:lifespan:31 - Application shut down successfully
+2025-10-25 19:18:00 | INFO     | app.main:lifespan:17 - Starting Tally PostgreSQL Connector...
+2025-10-25 19:18:00 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 19:18:00 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 19:18:00 | INFO     | app.main:lifespan:20 - Application started successfully
+2025-10-25 19:21:37 | ERROR    | app.core.tally_client:send_request:47 - Error sending request to Tally: UTF-16 stream does not start with BOM
+2025-10-25 19:21:39 | ERROR    | app.core.tally_client:send_request:47 - Error sending request to Tally: UTF-16 stream does not start with BOM
+2025-10-25 19:21:41 | ERROR    | app.core.tally_client:send_request:47 - Error sending request to Tally: UTF-16 stream does not start with BOM
+2025-10-25 19:25:29 | INFO     | app.main:lifespan:28 - Shutting down Tally PostgreSQL Connector...
+2025-10-25 19:25:29 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-25 19:25:29 | INFO     | app.core.sync_engine:shutdown:54 - Sync engine shutdown
+2025-10-25 19:25:29 | INFO     | app.main:lifespan:31 - Application shut down successfully
+2025-10-25 19:25:32 | INFO     | app.main:lifespan:17 - Starting Tally PostgreSQL Connector...
+2025-10-25 19:25:32 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 19:25:32 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 19:25:32 | INFO     | app.main:lifespan:20 - Application started successfully
+2025-10-25 19:26:11 | ERROR    | app.core.tally_client:send_request:44 - Tally request timeout after 30 seconds
+2025-10-25 19:26:43 | ERROR    | app.core.tally_client:send_request:44 - Tally request timeout after 30 seconds
+2025-10-25 19:27:15 | ERROR    | app.core.tally_client:send_request:44 - Tally request timeout after 30 seconds
+2025-10-25 19:27:15 | INFO     | app.main:lifespan:28 - Shutting down Tally PostgreSQL Connector...
+2025-10-25 19:27:15 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-25 19:27:15 | INFO     | app.core.sync_engine:shutdown:54 - Sync engine shutdown
+2025-10-25 19:27:15 | INFO     | app.main:lifespan:31 - Application shut down successfully
+2025-10-25 19:28:33 | INFO     | app.main:lifespan:17 - Starting Tally PostgreSQL Connector...
+2025-10-25 19:28:33 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 19:28:33 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 19:28:33 | INFO     | app.main:lifespan:20 - Application started successfully
+2025-10-25 19:29:57 | ERROR    | app.core.tally_client:send_request:41 - Cannot connect to Tally at http://192.168.8.99:9000
+2025-10-25 19:31:14 | ERROR    | app.core.tally_client:send_request:41 - Cannot connect to Tally at http://192.168.8.99:9000
+2025-10-25 19:32:31 | ERROR    | app.core.tally_client:send_request:41 - Cannot connect to Tally at http://192.168.8.99:9000
+2025-10-25 19:41:16 | ERROR    | app.core.tally_client:send_request:41 - Cannot connect to Tally at http://192.168.8.99:9000
+2025-10-25 19:42:33 | ERROR    | app.core.tally_client:send_request:41 - Cannot connect to Tally at http://192.168.8.99:9000
+2025-10-25 19:43:50 | ERROR    | app.core.tally_client:send_request:41 - Cannot connect to Tally at http://192.168.8.99:9000
+2025-10-25 19:43:50 | ERROR    | app.core.tally_client:get_alter_ids:301 - Error fetching AlterIDs: RetryError[<Future at 0x104eabe00 state=finished raised ConnectionError>]
+2025-10-25 19:43:50 | ERROR    | app.api.routes.tally:get_alter_ids:59 - Failed to get AlterIDs: RetryError[<Future at 0x104eabe00 state=finished raised ConnectionError>]
+2025-10-25 19:52:28 | INFO     | app.main:lifespan:28 - Shutting down Tally PostgreSQL Connector...
+2025-10-25 19:52:28 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-25 19:52:28 | INFO     | app.core.sync_engine:shutdown:54 - Sync engine shutdown
+2025-10-25 19:52:28 | INFO     | app.main:lifespan:31 - Application shut down successfully
+2025-10-25 19:52:30 | INFO     | app.main:lifespan:17 - Starting Tally PostgreSQL Connector...
+2025-10-25 19:52:30 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 19:52:30 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 19:52:30 | INFO     | app.main:lifespan:20 - Application started successfully
+2025-10-25 19:54:10 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: auto, to: auto, truncate: False)
+2025-10-25 19:54:10 | ERROR    | app.core.sync_engine:perform_full_sync:170 - Full sync failed: No active company found in Tally
+2025-10-25 20:25:28 | INFO     | app.main:lifespan:28 - Shutting down Tally PostgreSQL Connector...
+2025-10-25 20:25:28 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-25 20:25:28 | INFO     | app.core.sync_engine:shutdown:54 - Sync engine shutdown
+2025-10-25 20:25:28 | INFO     | app.main:lifespan:31 - Application shut down successfully
+2025-10-25 20:25:30 | INFO     | app.main:lifespan:17 - Starting Tally PostgreSQL Connector...
+2025-10-25 20:25:30 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:25:30 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:25:30 | INFO     | app.main:lifespan:20 - Application started successfully
+2025-10-25 20:25:46 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: auto, to: auto, truncate: False)
+2025-10-25 20:25:46 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:25:46 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-25 20:25:46 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_group
+2025-10-25 20:25:46 | ERROR    | app.core.postgres_client:bulk_insert_csv:220 - Error bulk inserting into mst_group: missing data for column "alterid"
+CONTEXT:  COPY mst_group, line 2: "2536"
+
+2025-10-25 20:25:46 | ERROR    | app.core.sync_engine:_sync_table:377 - Error syncing table mst_group: missing data for column "alterid"
+CONTEXT:  COPY mst_group, line 2: "2536"
+
+2025-10-25 20:25:46 | ERROR    | app.core.sync_engine:perform_full_sync:170 - Full sync failed: missing data for column "alterid"
+CONTEXT:  COPY mst_group, line 2: "2536"
+
+2025-10-25 20:29:10 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:29:10 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:29:25 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:29:25 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:29:25 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:29:25 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:29:25 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-25 20:29:25 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_group
+2025-10-25 20:29:25 | ERROR    | app.core.postgres_client:bulk_insert_csv:220 - Error bulk inserting into mst_group: value too long for type character varying(64)
+CONTEXT:  COPY mst_group, line 3, column guid: "8b86f164-1fb3-499a-886c-28646d73f210-0000000b,2525,Bank OD A/c,Loans (Liability),Bank OD A/c,0,0,1,0..."
+
+2025-10-25 20:29:25 | ERROR    | app.core.sync_engine:_sync_table:377 - Error syncing table mst_group: value too long for type character varying(64)
+CONTEXT:  COPY mst_group, line 3, column guid: "8b86f164-1fb3-499a-886c-28646d73f210-0000000b,2525,Bank OD A/c,Loans (Liability),Bank OD A/c,0,0,1,0..."
+
+2025-10-25 20:29:25 | ERROR    | app.core.sync_engine:perform_full_sync:170 - Full sync failed: value too long for type character varying(64)
+CONTEXT:  COPY mst_group, line 3, column guid: "8b86f164-1fb3-499a-886c-28646d73f210-0000000b,2525,Bank OD A/c,Loans (Liability),Bank OD A/c,0,0,1,0..."
+
+2025-10-25 20:29:47 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:29:47 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:30:16 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:30:16 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:30:52 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:30:52 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:30:52 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:30:53 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:30:53 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-25 20:30:53 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_group
+2025-10-25 20:30:53 | ERROR    | app.core.postgres_client:bulk_insert_csv:220 - Error bulk inserting into mst_group: missing data for column "sort_position"
+CONTEXT:  COPY mst_group, line 2: ""8b86f164-1fb3-499a-886c-28646d73f210-0000000b","2525","Bank OD A/c","Loans (Liability)","0","0","1"..."
+
+2025-10-25 20:30:53 | ERROR    | app.core.sync_engine:_sync_table:377 - Error syncing table mst_group: missing data for column "sort_position"
+CONTEXT:  COPY mst_group, line 2: ""8b86f164-1fb3-499a-886c-28646d73f210-0000000b","2525","Bank OD A/c","Loans (Liability)","0","0","1"..."
+
+2025-10-25 20:30:53 | ERROR    | app.core.sync_engine:perform_full_sync:170 - Full sync failed: missing data for column "sort_position"
+CONTEXT:  COPY mst_group, line 2: ""8b86f164-1fb3-499a-886c-28646d73f210-0000000b","2525","Bank OD A/c","Loans (Liability)","0","0","1"..."
+
+2025-10-25 20:31:19 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:31:30 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:31:30 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:31:42 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:31:42 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:32:11 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:32:11 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:32:26 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:32:26 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:32:42 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:32:42 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:32:42 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:32:42 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:32:42 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-25 20:32:42 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_group
+2025-10-25 20:32:42 | WARNING  | app.core.sync_engine:_sync_table:337 - Table mst_group does not exist, skipping...
+2025-10-25 20:32:42 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_ledger
+2025-10-25 20:32:43 | ERROR    | app.core.postgres_client:bulk_insert_csv:220 - Error bulk inserting into mst_ledger: invalid input syntax for type smallint: "500 GB SSD DRIVE"
+CONTEXT:  COPY mst_ledger, line 2, column is_revenue: "500 GB SSD DRIVE"
+
+2025-10-25 20:32:43 | ERROR    | app.core.sync_engine:_sync_table:377 - Error syncing table mst_ledger: invalid input syntax for type smallint: "500 GB SSD DRIVE"
+CONTEXT:  COPY mst_ledger, line 2, column is_revenue: "500 GB SSD DRIVE"
+
+2025-10-25 20:32:43 | ERROR    | app.core.sync_engine:perform_full_sync:170 - Full sync failed: invalid input syntax for type smallint: "500 GB SSD DRIVE"
+CONTEXT:  COPY mst_ledger, line 2, column is_revenue: "500 GB SSD DRIVE"
+
+2025-10-25 20:33:18 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:33:18 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:34:08 | INFO     | app.main:lifespan:28 - Shutting down Tally PostgreSQL Connector...
+2025-10-25 20:34:08 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-25 20:34:08 | INFO     | app.core.sync_engine:shutdown:54 - Sync engine shutdown
+2025-10-25 20:34:08 | INFO     | app.main:lifespan:31 - Application shut down successfully
+2025-10-25 20:34:10 | INFO     | app.main:lifespan:17 - Starting Tally PostgreSQL Connector...
+2025-10-25 20:34:10 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:34:10 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:34:10 | INFO     | app.main:lifespan:20 - Application started successfully
+2025-10-25 20:34:24 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: auto, to: auto, truncate: False)
+2025-10-25 20:34:24 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:34:24 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-25 20:34:24 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_group
+2025-10-25 20:34:24 | WARNING  | app.core.sync_engine:_sync_table:337 - Table mst_group does not exist, skipping...
+2025-10-25 20:34:24 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_ledger
+2025-10-25 20:34:24 | ERROR    | app.core.postgres_client:bulk_insert_csv:220 - Error bulk inserting into mst_ledger: invalid input syntax for type smallint: "500 GB SSD DRIVE"
+CONTEXT:  COPY mst_ledger, line 2, column is_revenue: "500 GB SSD DRIVE"
+
+2025-10-25 20:34:24 | ERROR    | app.core.sync_engine:_sync_table:377 - Error syncing table mst_ledger: invalid input syntax for type smallint: "500 GB SSD DRIVE"
+CONTEXT:  COPY mst_ledger, line 2, column is_revenue: "500 GB SSD DRIVE"
+
+2025-10-25 20:34:24 | ERROR    | app.core.sync_engine:perform_full_sync:170 - Full sync failed: invalid input syntax for type smallint: "500 GB SSD DRIVE"
+CONTEXT:  COPY mst_ledger, line 2, column is_revenue: "500 GB SSD DRIVE"
+
+2025-10-25 20:35:14 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:35:14 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:39:00 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:39:00 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:39:00 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:39:00 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:39:00 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-25 20:39:00 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_group
+2025-10-25 20:39:01 | INFO     | app.core.sync_engine:_sync_table:352 - Table mst_group does not exist, creating from CSV structure...
+2025-10-25 20:39:01 | INFO     | app.core.postgres_client:create_table_from_csv:370 - Created table mst_group with 9 fields
+2025-10-25 20:39:01 | ERROR    | app.core.postgres_client:bulk_insert_csv:226 - Error bulk inserting into mst_group: missing data for column "field_9"
+CONTEXT:  COPY mst_group, line 3: ""8b86f164-1fb3-499a-886c-28646d73f210-00000007","2521","Branch / Divisions","0","0","1","0","70""
+
+2025-10-25 20:39:01 | ERROR    | app.core.sync_engine:_sync_table:372 - Error syncing table mst_group: missing data for column "field_9"
+CONTEXT:  COPY mst_group, line 3: ""8b86f164-1fb3-499a-886c-28646d73f210-00000007","2521","Branch / Divisions","0","0","1","0","70""
+
+2025-10-25 20:39:01 | ERROR    | app.core.sync_engine:perform_full_sync:170 - Full sync failed: missing data for column "field_9"
+CONTEXT:  COPY mst_group, line 3: ""8b86f164-1fb3-499a-886c-28646d73f210-00000007","2521","Branch / Divisions","0","0","1","0","70""
+
+2025-10-25 20:39:24 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:39:24 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:39:24 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:39:24 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:39:24 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-25 20:39:24 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_group
+2025-10-25 20:39:24 | INFO     | app.core.sync_engine:_sync_table:352 - Table mst_group does not exist, creating from CSV structure...
+2025-10-25 20:39:24 | INFO     | app.core.postgres_client:create_table_from_csv:370 - Created table mst_group with 8 fields
+2025-10-25 20:39:24 | ERROR    | app.core.postgres_client:bulk_insert_csv:226 - Error bulk inserting into mst_group: column "field_9" of relation "mst_group" does not exist
+
+2025-10-25 20:39:24 | ERROR    | app.core.sync_engine:_sync_table:372 - Error syncing table mst_group: column "field_9" of relation "mst_group" does not exist
+
+2025-10-25 20:39:24 | ERROR    | app.core.sync_engine:perform_full_sync:170 - Full sync failed: column "field_9" of relation "mst_group" does not exist
+
+2025-10-25 20:40:03 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:40:03 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:40:03 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:41:18 | ERROR    | app.core.tally_client:send_request:41 - Cannot connect to Tally at http://192.168.8.99:9000
+2025-10-25 20:41:24 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:41:24 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-25 20:41:24 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_group
+2025-10-25 20:41:24 | INFO     | app.core.sync_engine:_sync_table:352 - Table mst_group does not exist, creating from CSV structure...
+2025-10-25 20:41:24 | INFO     | app.core.postgres_client:create_table_from_csv:371 - Created table mst_group with 8 fields
+2025-10-25 20:41:24 | ERROR    | app.core.postgres_client:bulk_insert_csv:227 - Error bulk inserting into mst_group: extra data after last expected column
+CONTEXT:  COPY mst_group, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-00000016","2536","Bank Accounts","Current Assets","0","1","1",..."
+
+2025-10-25 20:41:24 | ERROR    | app.core.sync_engine:_sync_table:372 - Error syncing table mst_group: extra data after last expected column
+CONTEXT:  COPY mst_group, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-00000016","2536","Bank Accounts","Current Assets","0","1","1",..."
+
+2025-10-25 20:41:24 | ERROR    | app.core.sync_engine:perform_full_sync:170 - Full sync failed: extra data after last expected column
+CONTEXT:  COPY mst_group, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-00000016","2536","Bank Accounts","Current Assets","0","1","1",..."
+
+2025-10-25 20:42:21 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:42:21 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:42:21 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:42:21 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:42:21 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-25 20:42:21 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_group
+2025-10-25 20:42:21 | INFO     | app.core.sync_engine:_sync_table:352 - Table mst_group does not exist, creating from CSV structure...
+2025-10-25 20:42:21 | INFO     | app.core.postgres_client:create_table_from_csv:371 - Created table mst_group with 8 fields
+2025-10-25 20:42:21 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 47 rows into mst_group
+2025-10-25 20:42:21 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 47 rows to mst_group
+2025-10-25 20:42:21 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_ledger
+2025-10-25 20:42:21 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table mst_ledger
+2025-10-25 20:42:21 | ERROR    | app.core.postgres_client:bulk_insert_csv:227 - Error bulk inserting into mst_ledger: missing data for column "is_revenue"
+CONTEXT:  COPY mst_ledger, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-000000f9","2600","365 SHAREDSPACE","Sundry Creditors","0","0",..."
+
+2025-10-25 20:42:21 | ERROR    | app.core.sync_engine:_sync_table:372 - Error syncing table mst_ledger: missing data for column "is_revenue"
+CONTEXT:  COPY mst_ledger, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-000000f9","2600","365 SHAREDSPACE","Sundry Creditors","0","0",..."
+
+2025-10-25 20:42:21 | ERROR    | app.core.sync_engine:perform_full_sync:170 - Full sync failed: missing data for column "is_revenue"
+CONTEXT:  COPY mst_ledger, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-000000f9","2600","365 SHAREDSPACE","Sundry Creditors","0","0",..."
+
+2025-10-25 20:42:39 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:42:39 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:42:39 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:42:39 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:42:39 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-25 20:42:39 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_group
+2025-10-25 20:42:39 | INFO     | app.core.sync_engine:_sync_table:352 - Table mst_group does not exist, creating from CSV structure...
+2025-10-25 20:42:39 | INFO     | app.core.postgres_client:create_table_from_csv:371 - Created table mst_group with 8 fields
+2025-10-25 20:42:39 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 47 rows into mst_group
+2025-10-25 20:42:39 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 47 rows to mst_group
+2025-10-25 20:42:39 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_ledger
+2025-10-25 20:42:39 | INFO     | app.core.sync_engine:_sync_table:352 - Table mst_ledger does not exist, creating from CSV structure...
+2025-10-25 20:42:39 | INFO     | app.core.postgres_client:create_table_from_csv:371 - Created table mst_ledger with 13 fields
+2025-10-25 20:42:39 | ERROR    | app.core.postgres_client:bulk_insert_csv:227 - Error bulk inserting into mst_ledger: missing data for column "field_9"
+CONTEXT:  COPY mst_ledger, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-000000f9","2600","365 SHAREDSPACE","Sundry Creditors","0","0",..."
+
+2025-10-25 20:42:39 | ERROR    | app.core.sync_engine:_sync_table:372 - Error syncing table mst_ledger: missing data for column "field_9"
+CONTEXT:  COPY mst_ledger, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-000000f9","2600","365 SHAREDSPACE","Sundry Creditors","0","0",..."
+
+2025-10-25 20:42:39 | ERROR    | app.core.sync_engine:perform_full_sync:170 - Full sync failed: missing data for column "field_9"
+CONTEXT:  COPY mst_ledger, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-000000f9","2600","365 SHAREDSPACE","Sundry Creditors","0","0",..."
+
+2025-10-25 20:42:55 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:42:55 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:43:07 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:43:07 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:44:20 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:44:20 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:44:20 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:44:20 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:44:20 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-25 20:44:20 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_group
+2025-10-25 20:44:21 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table mst_group
+2025-10-25 20:44:21 | ERROR    | app.core.postgres_client:bulk_insert_csv:227 - Error bulk inserting into mst_group: extra data after last expected column
+CONTEXT:  COPY mst_group, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-00000016","2536","Bank Accounts","Current Assets","0","1","1",..."
+
+2025-10-25 20:44:21 | ERROR    | app.core.sync_engine:_sync_table:372 - Error syncing table mst_group: extra data after last expected column
+CONTEXT:  COPY mst_group, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-00000016","2536","Bank Accounts","Current Assets","0","1","1",..."
+
+2025-10-25 20:44:21 | ERROR    | app.core.sync_engine:perform_full_sync:170 - Full sync failed: extra data after last expected column
+CONTEXT:  COPY mst_group, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-00000016","2536","Bank Accounts","Current Assets","0","1","1",..."
+
+2025-10-25 20:44:33 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:44:33 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:44:33 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:44:33 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:44:33 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-25 20:44:33 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_group
+2025-10-25 20:44:34 | INFO     | app.core.sync_engine:_sync_table:352 - Table mst_group does not exist, creating from CSV structure...
+2025-10-25 20:44:34 | INFO     | app.core.postgres_client:create_table_from_csv:371 - Created table mst_group with 9 fields
+2025-10-25 20:44:34 | ERROR    | app.core.postgres_client:bulk_insert_csv:227 - Error bulk inserting into mst_group: extra data after last expected column
+CONTEXT:  COPY mst_group, line 18: ""8b86f164-1fb3-499a-886c-28646d73f210-00000004","2518","Fixed Assets","0","1","1","0","40"",""
+"8b86..."
+
+2025-10-25 20:44:34 | ERROR    | app.core.sync_engine:_sync_table:372 - Error syncing table mst_group: extra data after last expected column
+CONTEXT:  COPY mst_group, line 18: ""8b86f164-1fb3-499a-886c-28646d73f210-00000004","2518","Fixed Assets","0","1","1","0","40"",""
+"8b86..."
+
+2025-10-25 20:44:34 | ERROR    | app.core.sync_engine:perform_full_sync:170 - Full sync failed: extra data after last expected column
+CONTEXT:  COPY mst_group, line 18: ""8b86f164-1fb3-499a-886c-28646d73f210-00000004","2518","Fixed Assets","0","1","1","0","40"",""
+"8b86..."
+
+2025-10-25 20:46:44 | INFO     | app.main:lifespan:28 - Shutting down Tally PostgreSQL Connector...
+2025-10-25 20:46:44 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-25 20:46:44 | INFO     | app.core.sync_engine:shutdown:54 - Sync engine shutdown
+2025-10-25 20:46:44 | INFO     | app.main:lifespan:31 - Application shut down successfully
+2025-10-25 20:46:47 | INFO     | app.main:lifespan:17 - Starting Tally PostgreSQL Connector...
+2025-10-25 20:46:47 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:46:47 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:46:47 | INFO     | app.main:lifespan:20 - Application started successfully
+2025-10-25 20:47:00 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: auto, to: auto, truncate: False)
+2025-10-25 20:47:00 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:47:00 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-25 20:47:00 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_group
+2025-10-25 20:47:00 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table mst_group
+2025-10-25 20:47:00 | ERROR    | app.core.postgres_client:bulk_insert_csv:227 - Error bulk inserting into mst_group: extra data after last expected column
+CONTEXT:  COPY mst_group, line 18: ""8b86f164-1fb3-499a-886c-28646d73f210-00000004","2518","Fixed Assets","0","1","1","0","40"",""
+"8b86..."
+
+2025-10-25 20:47:00 | ERROR    | app.core.sync_engine:_sync_table:372 - Error syncing table mst_group: extra data after last expected column
+CONTEXT:  COPY mst_group, line 18: ""8b86f164-1fb3-499a-886c-28646d73f210-00000004","2518","Fixed Assets","0","1","1","0","40"",""
+"8b86..."
+
+2025-10-25 20:47:00 | ERROR    | app.core.sync_engine:perform_full_sync:170 - Full sync failed: extra data after last expected column
+CONTEXT:  COPY mst_group, line 18: ""8b86f164-1fb3-499a-886c-28646d73f210-00000004","2518","Fixed Assets","0","1","1","0","40"",""
+"8b86..."
+
+2025-10-25 20:48:47 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:48:47 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:48:47 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:48:47 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:48:47 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-25 20:48:47 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_group
+2025-10-25 20:48:48 | INFO     | app.core.sync_engine:_sync_table:352 - Table mst_group does not exist, creating from CSV structure...
+2025-10-25 20:48:48 | INFO     | app.core.postgres_client:create_table_from_csv:372 - Created table mst_group with 9 fields
+2025-10-25 20:48:48 | ERROR    | app.core.postgres_client:bulk_insert_csv:227 - Error bulk inserting into mst_group: syntax error at or near ")"
+LINE 3: ...H (FORMAT CSV, HEADER FALSE, NULL '', FORCE_NULL (), ENCODIN...
+                                                             ^
+
+2025-10-25 20:48:48 | ERROR    | app.core.sync_engine:_sync_table:372 - Error syncing table mst_group: syntax error at or near ")"
+LINE 3: ...H (FORMAT CSV, HEADER FALSE, NULL '', FORCE_NULL (), ENCODIN...
+                                                             ^
+
+2025-10-25 20:48:48 | ERROR    | app.core.sync_engine:perform_full_sync:170 - Full sync failed: syntax error at or near ")"
+LINE 3: ...H (FORMAT CSV, HEADER FALSE, NULL '', FORCE_NULL (), ENCODIN...
+                                                             ^
+
+2025-10-25 20:49:10 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:49:10 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:49:10 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:49:11 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:49:11 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-25 20:49:11 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_group
+2025-10-25 20:49:11 | INFO     | app.core.sync_engine:_sync_table:352 - Table mst_group does not exist, creating from CSV structure...
+2025-10-25 20:49:11 | INFO     | app.core.postgres_client:create_table_from_csv:372 - Created table mst_group with 9 fields
+2025-10-25 20:49:11 | ERROR    | app.core.postgres_client:bulk_insert_csv:227 - Error bulk inserting into mst_group: missing data for column "field_9"
+CONTEXT:  COPY mst_group, line 3: ""8b86f164-1fb3-499a-886c-28646d73f210-00000007","2521","Branch / Divisions","0","0","1","0","70""
+
+2025-10-25 20:49:11 | ERROR    | app.core.sync_engine:_sync_table:372 - Error syncing table mst_group: missing data for column "field_9"
+CONTEXT:  COPY mst_group, line 3: ""8b86f164-1fb3-499a-886c-28646d73f210-00000007","2521","Branch / Divisions","0","0","1","0","70""
+
+2025-10-25 20:49:11 | ERROR    | app.core.sync_engine:perform_full_sync:170 - Full sync failed: missing data for column "field_9"
+CONTEXT:  COPY mst_group, line 3: ""8b86f164-1fb3-499a-886c-28646d73f210-00000007","2521","Branch / Divisions","0","0","1","0","70""
+
+2025-10-25 20:49:56 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:49:56 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:49:56 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:49:56 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:49:56 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-25 20:49:56 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_group
+2025-10-25 20:49:57 | INFO     | app.core.sync_engine:_sync_table:352 - Table mst_group does not exist, creating from CSV structure...
+2025-10-25 20:49:57 | INFO     | app.core.postgres_client:create_table_from_csv:372 - Created table mst_group with 8 fields
+2025-10-25 20:49:57 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 47 rows into mst_group
+2025-10-25 20:49:57 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 47 rows to mst_group
+2025-10-25 20:49:57 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_ledger
+2025-10-25 20:49:57 | INFO     | app.core.sync_engine:_sync_table:352 - Table mst_ledger does not exist, creating from CSV structure...
+2025-10-25 20:49:57 | INFO     | app.core.postgres_client:create_table_from_csv:372 - Created table mst_ledger with 8 fields
+2025-10-25 20:49:57 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 154 rows into mst_ledger
+2025-10-25 20:49:57 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 154 rows to mst_ledger
+2025-10-25 20:49:57 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_vouchertype
+2025-10-25 20:49:57 | INFO     | app.core.sync_engine:_sync_table:352 - Table mst_vouchertype does not exist, creating from CSV structure...
+2025-10-25 20:49:57 | INFO     | app.core.postgres_client:create_table_from_csv:372 - Created table mst_vouchertype with 7 fields
+2025-10-25 20:49:57 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 27 rows into mst_vouchertype
+2025-10-25 20:49:57 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 27 rows to mst_vouchertype
+2025-10-25 20:49:57 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_stock_item
+2025-10-25 20:49:57 | INFO     | app.core.sync_engine:_sync_table:352 - Table mst_stock_item does not exist, creating from CSV structure...
+2025-10-25 20:49:57 | INFO     | app.core.postgres_client:create_table_from_csv:372 - Created table mst_stock_item with 17 fields
+2025-10-25 20:49:57 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 3 rows into mst_stock_item
+2025-10-25 20:49:57 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 3 rows to mst_stock_item
+2025-10-25 20:49:57 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_cost_category
+2025-10-25 20:49:57 | INFO     | app.core.sync_engine:_sync_table:352 - Table mst_cost_category does not exist, creating from CSV structure...
+2025-10-25 20:49:57 | INFO     | app.core.postgres_client:create_table_from_csv:372 - Created table mst_cost_category with 5 fields
+2025-10-25 20:49:57 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 1 rows into mst_cost_category
+2025-10-25 20:49:57 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 1 rows to mst_cost_category
+2025-10-25 20:49:57 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_cost_centre
+2025-10-25 20:49:57 | INFO     | app.core.sync_engine:_sync_table:352 - Table mst_cost_centre does not exist, creating from CSV structure...
+2025-10-25 20:49:57 | INFO     | app.core.postgres_client:create_table_from_csv:372 - Created table mst_cost_centre with 4 fields
+2025-10-25 20:49:57 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 2 rows into mst_cost_centre
+2025-10-25 20:49:57 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 2 rows to mst_cost_centre
+2025-10-25 20:49:57 | INFO     | app.core.sync_engine:perform_full_sync:128 - Processing transaction tables...
+2025-10-25 20:49:57 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: trn_voucher
+2025-10-25 20:49:57 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table trn_voucher
+2025-10-25 20:49:57 | ERROR    | app.core.postgres_client:bulk_insert_csv:227 - Error bulk inserting into trn_voucher: missing data for column "reference_date"
+CONTEXT:  COPY trn_voucher, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-000000b7","0","2025-05-01","Journal","57","�","0""
+
+2025-10-25 20:49:57 | ERROR    | app.core.sync_engine:_sync_table:372 - Error syncing table trn_voucher: missing data for column "reference_date"
+CONTEXT:  COPY trn_voucher, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-000000b7","0","2025-05-01","Journal","57","�","0""
+
+2025-10-25 20:49:57 | ERROR    | app.core.sync_engine:perform_full_sync:170 - Full sync failed: missing data for column "reference_date"
+CONTEXT:  COPY trn_voucher, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-000000b7","0","2025-05-01","Journal","57","�","0""
+
+2025-10-25 20:50:15 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-25 20:50:15 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-25 20:50:15 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_group
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table mst_group
+2025-10-25 20:50:51 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 47 rows into mst_group
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 47 rows to mst_group
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_ledger
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table mst_ledger
+2025-10-25 20:50:51 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 154 rows into mst_ledger
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 154 rows to mst_ledger
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_vouchertype
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table mst_vouchertype
+2025-10-25 20:50:51 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 27 rows into mst_vouchertype
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 27 rows to mst_vouchertype
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_stock_item
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table mst_stock_item
+2025-10-25 20:50:51 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 3 rows into mst_stock_item
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 3 rows to mst_stock_item
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_cost_category
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table mst_cost_category
+2025-10-25 20:50:51 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 1 rows into mst_cost_category
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 1 rows to mst_cost_category
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_cost_centre
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table mst_cost_centre
+2025-10-25 20:50:51 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 2 rows into mst_cost_centre
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 2 rows to mst_cost_centre
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:perform_full_sync:128 - Processing transaction tables...
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: trn_voucher
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:352 - Table trn_voucher does not exist, creating from CSV structure...
+2025-10-25 20:50:51 | INFO     | app.core.postgres_client:create_table_from_csv:372 - Created table trn_voucher with 7 fields
+2025-10-25 20:50:51 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 294 rows into trn_voucher
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 294 rows to trn_voucher
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: trn_accounting
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:347 - No data returned for table trn_accounting
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: trn_inventory
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:347 - No data returned for table trn_inventory
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: trn_cost_centre
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:347 - No data returned for table trn_cost_centre
+2025-10-25 20:50:51 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: trn_bill
+2025-10-25 20:50:52 | INFO     | app.core.sync_engine:_sync_table:347 - No data returned for table trn_bill
+2025-10-25 20:50:52 | INFO     | app.core.sync_engine:_update_sync_config:526 - Updated sync configuration
+2025-10-25 20:50:52 | INFO     | app.core.sync_engine:perform_full_sync:163 - Full sync completed successfully: {'success': True, 'mode': 'full', 'company': 'ZENALYST PRIVATE LIMITED', 'from_date': None, 'to_date': None, 'tables_synced': 11, 'total_rows': 528, 'duration_seconds': 36.338839, 'timestamp': '2025-10-25T20:50:52.087268'}
+2025-10-27 17:54:33 | INFO     | app.main:lifespan:28 - Shutting down Tally PostgreSQL Connector...
+2025-10-27 17:54:33 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-27 17:54:33 | INFO     | app.core.sync_engine:shutdown:54 - Sync engine shutdown
+2025-10-27 17:54:33 | INFO     | app.main:lifespan:31 - Application shut down successfully
+2025-10-27 17:54:36 | INFO     | app.main:lifespan:17 - Starting Tally PostgreSQL Connector...
+2025-10-27 17:54:36 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 17:54:36 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-27 17:54:36 | INFO     | app.main:lifespan:20 - Application started successfully
+2025-10-27 17:56:10 | ERROR    | app.core.tally_client:send_request:41 - Cannot connect to Tally at http://192.168.8.99:9000
+2025-10-27 17:58:43 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 17:58:43 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-27 17:58:43 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: None, to: None, truncate: False)
+2025-10-27 17:58:43 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-27 17:58:43 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-27 17:58:43 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_group
+2025-10-27 17:58:43 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table mst_group
+2025-10-27 17:58:44 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 48 rows into mst_group
+2025-10-27 17:58:44 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 48 rows to mst_group
+2025-10-27 17:58:44 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_ledger
+2025-10-27 17:58:44 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table mst_ledger
+2025-10-27 17:58:44 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 156 rows into mst_ledger
+2025-10-27 17:58:44 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 156 rows to mst_ledger
+2025-10-27 17:58:44 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_vouchertype
+2025-10-27 17:58:44 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table mst_vouchertype
+2025-10-27 17:58:44 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 27 rows into mst_vouchertype
+2025-10-27 17:58:44 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 27 rows to mst_vouchertype
+2025-10-27 17:58:44 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_stock_item
+2025-10-27 17:58:44 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table mst_stock_item
+2025-10-27 17:58:44 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 3 rows into mst_stock_item
+2025-10-27 17:58:44 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 3 rows to mst_stock_item
+2025-10-27 17:58:44 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_cost_category
+2025-10-27 17:58:44 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table mst_cost_category
+2025-10-27 17:58:44 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 1 rows into mst_cost_category
+2025-10-27 17:58:44 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 1 rows to mst_cost_category
+2025-10-27 17:58:44 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_cost_centre
+2025-10-27 17:58:44 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table mst_cost_centre
+2025-10-27 17:58:44 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 2 rows into mst_cost_centre
+2025-10-27 17:58:44 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 2 rows to mst_cost_centre
+2025-10-27 17:58:44 | INFO     | app.core.sync_engine:perform_full_sync:128 - Processing transaction tables...
+2025-10-27 17:58:44 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: trn_voucher
+2025-10-27 17:58:44 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table trn_voucher
+2025-10-27 17:58:44 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 302 rows into trn_voucher
+2025-10-27 17:58:44 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 302 rows to trn_voucher
+2025-10-27 17:58:44 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: trn_accounting
+2025-10-27 17:58:45 | INFO     | app.core.sync_engine:_sync_table:347 - No data returned for table trn_accounting
+2025-10-27 17:58:45 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: trn_inventory
+2025-10-27 17:58:45 | INFO     | app.core.sync_engine:_sync_table:347 - No data returned for table trn_inventory
+2025-10-27 17:58:45 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: trn_cost_centre
+2025-10-27 17:58:45 | INFO     | app.core.sync_engine:_sync_table:347 - No data returned for table trn_cost_centre
+2025-10-27 17:58:45 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: trn_bill
+2025-10-27 17:58:45 | INFO     | app.core.sync_engine:_sync_table:347 - No data returned for table trn_bill
+2025-10-27 17:58:45 | INFO     | app.core.sync_engine:_update_sync_config:526 - Updated sync configuration
+2025-10-27 17:58:45 | INFO     | app.core.sync_engine:perform_full_sync:163 - Full sync completed successfully: {'success': True, 'mode': 'full', 'company': 'ZENALYST PRIVATE LIMITED', 'from_date': None, 'to_date': None, 'tables_synced': 11, 'total_rows': 539, 'duration_seconds': 1.934861, 'timestamp': '2025-10-27T17:58:45.731859'}
+2025-10-27 17:59:45 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: auto, to: auto, truncate: False)
+2025-10-27 17:59:45 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 17:59:45 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-27 17:59:45 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_group
+2025-10-27 17:59:46 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table mst_group
+2025-10-27 17:59:46 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 35 rows into mst_group
+2025-10-27 17:59:46 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 35 rows to mst_group
+2025-10-27 17:59:46 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_ledger
+2025-10-27 17:59:46 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table mst_ledger
+2025-10-27 17:59:46 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 175 rows into mst_ledger
+2025-10-27 17:59:46 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 175 rows to mst_ledger
+2025-10-27 17:59:46 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_vouchertype
+2025-10-27 17:59:46 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table mst_vouchertype
+2025-10-27 17:59:46 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 25 rows into mst_vouchertype
+2025-10-27 17:59:46 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 25 rows to mst_vouchertype
+2025-10-27 17:59:46 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_stock_item
+2025-10-27 17:59:46 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table mst_stock_item
+2025-10-27 17:59:46 | ERROR    | app.core.postgres_client:bulk_insert_csv:227 - Error bulk inserting into mst_stock_item: missing data for column "field_4"
+CONTEXT:  COPY mst_stock_item, line 1: ""55525653-d566-4e71-a126-89687b0e4a4f-0000018c","650","12 Model box, 3 socket, 1 Switch plate and ci..."
+
+2025-10-27 17:59:46 | ERROR    | app.core.sync_engine:_sync_table:372 - Error syncing table mst_stock_item: missing data for column "field_4"
+CONTEXT:  COPY mst_stock_item, line 1: ""55525653-d566-4e71-a126-89687b0e4a4f-0000018c","650","12 Model box, 3 socket, 1 Switch plate and ci..."
+
+2025-10-27 17:59:46 | ERROR    | app.core.sync_engine:perform_full_sync:170 - Full sync failed: missing data for column "field_4"
+CONTEXT:  COPY mst_stock_item, line 1: ""55525653-d566-4e71-a126-89687b0e4a4f-0000018c","650","12 Model box, 3 socket, 1 Switch plate and ci..."
+
+2025-10-27 18:03:51 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 18:03:51 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-27 18:04:09 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 18:04:09 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-27 18:04:09 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: None, to: None, truncate: False)
+2025-10-27 18:04:09 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:04:09 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-27 18:04:09 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_group
+2025-10-27 18:04:09 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table mst_group
+2025-10-27 18:04:09 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 35 rows into mst_group
+2025-10-27 18:04:09 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 35 rows to mst_group
+2025-10-27 18:04:09 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_ledger
+2025-10-27 18:04:09 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table mst_ledger
+2025-10-27 18:04:09 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 175 rows into mst_ledger
+2025-10-27 18:04:09 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 175 rows to mst_ledger
+2025-10-27 18:04:09 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_vouchertype
+2025-10-27 18:04:09 | INFO     | app.core.sync_engine:_sync_table:355 - Using existing table mst_vouchertype
+2025-10-27 18:04:09 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 25 rows into mst_vouchertype
+2025-10-27 18:04:09 | INFO     | app.core.sync_engine:_sync_table:368 - Synced 25 rows to mst_vouchertype
+2025-10-27 18:04:09 | INFO     | app.core.sync_engine:_sync_table:332 - Syncing table: mst_stock_item
+2025-10-27 18:04:09 | INFO     | app.core.sync_engine:_sync_table:352 - Table mst_stock_item does not exist, creating from CSV structure...
+2025-10-27 18:04:09 | INFO     | app.core.postgres_client:create_table_from_csv:372 - Created table mst_stock_item with 3 fields
+2025-10-27 18:04:09 | ERROR    | app.core.postgres_client:bulk_insert_csv:227 - Error bulk inserting into mst_stock_item: extra data after last expected column
+CONTEXT:  COPY mst_stock_item, line 171: ""55525653-d566-4e71-a126-89687b0e4a4f-00000274","1012","EnGenius EWS356-FIT 2x2 Enterprise grade Ind..."
+
+2025-10-27 18:04:09 | ERROR    | app.core.sync_engine:_sync_table:372 - Error syncing table mst_stock_item: extra data after last expected column
+CONTEXT:  COPY mst_stock_item, line 171: ""55525653-d566-4e71-a126-89687b0e4a4f-00000274","1012","EnGenius EWS356-FIT 2x2 Enterprise grade Ind..."
+
+2025-10-27 18:04:09 | ERROR    | app.core.sync_engine:perform_full_sync:170 - Full sync failed: extra data after last expected column
+CONTEXT:  COPY mst_stock_item, line 171: ""55525653-d566-4e71-a126-89687b0e4a4f-00000274","1012","EnGenius EWS356-FIT 2x2 Enterprise grade Ind..."
+
+2025-10-27 18:04:29 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 18:04:29 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-27 18:14:47 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 18:14:47 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-27 18:14:47 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: None, to: None, truncate: False)
+2025-10-27 18:14:47 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:14:47 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-27 18:14:47 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_group_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:14:47 | INFO     | app.core.sync_engine:_sync_table:364 - Table mst_group_cirrusflink_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:14:47 | INFO     | app.core.postgres_client:create_table_from_csv:363 - Field count analysis: min=8, max=9, most_common=9
+2025-10-27 18:14:47 | INFO     | app.core.postgres_client:create_table_from_csv:383 - Created table mst_group_cirrusflink_private_limited_cirrusflink_private_limited with 9 fields for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:14:47 | ERROR    | app.core.postgres_client:bulk_insert_csv:227 - Error bulk inserting into mst_group_cirrusflink_private_limited: syntax error at or near ")"
+LINE 2: ...        COPY public.mst_group_cirrusflink_private_limited ()
+                                                                      ^
+
+2025-10-27 18:14:47 | ERROR    | app.core.sync_engine:_sync_table:387 - Error syncing table mst_group_cirrusflink_private_limited: syntax error at or near ")"
+LINE 2: ...        COPY public.mst_group_cirrusflink_private_limited ()
+                                                                      ^
+
+2025-10-27 18:14:47 | ERROR    | app.core.sync_engine:perform_full_sync:172 - Full sync failed: syntax error at or near ")"
+LINE 2: ...        COPY public.mst_group_cirrusflink_private_limited ()
+                                                                      ^
+
+2025-10-27 18:15:18 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 18:15:18 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-27 18:15:18 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: None, to: None, truncate: False)
+2025-10-27 18:15:18 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:15:18 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-27 18:15:18 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_group_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:15:18 | INFO     | app.core.sync_engine:_sync_table:364 - Table mst_group_cirrusflink_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:15:18 | INFO     | app.core.postgres_client:create_table_from_csv:357 - Field count analysis: min=8, max=9, most_common=9
+2025-10-27 18:15:18 | INFO     | app.core.postgres_client:create_table_from_csv:377 - Created table mst_group_cirrusflink_private_limited with 9 fields for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:15:18 | ERROR    | app.core.postgres_client:bulk_insert_csv:227 - Error bulk inserting into mst_group_cirrusflink_private_limited: unterminated CSV quoted field
+CONTEXT:  COPY mst_group_cirrusflink_private_limited, line 35: ""55525653-d566-4e71-a126-89687b0e4a4f-00000009","10","Suspense A/c","0","0","1","0","90"",""
+"555256..."
+
+2025-10-27 18:15:18 | ERROR    | app.core.sync_engine:_sync_table:387 - Error syncing table mst_group_cirrusflink_private_limited: unterminated CSV quoted field
+CONTEXT:  COPY mst_group_cirrusflink_private_limited, line 35: ""55525653-d566-4e71-a126-89687b0e4a4f-00000009","10","Suspense A/c","0","0","1","0","90"",""
+"555256..."
+
+2025-10-27 18:15:18 | ERROR    | app.core.sync_engine:perform_full_sync:172 - Full sync failed: unterminated CSV quoted field
+CONTEXT:  COPY mst_group_cirrusflink_private_limited, line 35: ""55525653-d566-4e71-a126-89687b0e4a4f-00000009","10","Suspense A/c","0","0","1","0","90"",""
+"555256..."
+
+2025-10-27 18:15:47 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 18:15:47 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-27 18:15:47 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: None, to: None, truncate: False)
+2025-10-27 18:15:47 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:15:47 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-27 18:15:47 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_group_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:15:47 | INFO     | app.core.sync_engine:_sync_table:364 - Table mst_group_cirrusflink_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:15:47 | INFO     | app.core.postgres_client:create_table_from_csv:357 - Field count analysis: min=8, max=9, most_common=9
+2025-10-27 18:15:47 | INFO     | app.core.postgres_client:create_table_from_csv:377 - Created table mst_group_cirrusflink_private_limited with 9 fields for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:15:47 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 35 rows into mst_group_cirrusflink_private_limited
+2025-10-27 18:15:47 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 35 rows to mst_group_cirrusflink_private_limited
+2025-10-27 18:15:47 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_ledger_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:15:47 | INFO     | app.core.sync_engine:_sync_table:364 - Table mst_ledger_cirrusflink_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:15:47 | INFO     | app.core.postgres_client:create_table_from_csv:357 - Field count analysis: min=8, max=20, most_common=13
+2025-10-27 18:15:47 | INFO     | app.core.postgres_client:create_table_from_csv:377 - Created table mst_ledger_cirrusflink_private_limited with 13 fields for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:15:47 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 175 rows into mst_ledger_cirrusflink_private_limited
+2025-10-27 18:15:47 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 175 rows to mst_ledger_cirrusflink_private_limited
+2025-10-27 18:15:47 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_vouchertype_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:15:47 | INFO     | app.core.sync_engine:_sync_table:364 - Table mst_vouchertype_cirrusflink_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:15:47 | INFO     | app.core.postgres_client:create_table_from_csv:357 - Field count analysis: min=7, max=7, most_common=7
+2025-10-27 18:15:47 | INFO     | app.core.postgres_client:create_table_from_csv:377 - Created table mst_vouchertype_cirrusflink_private_limited with 7 fields for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:15:47 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 25 rows into mst_vouchertype_cirrusflink_private_limited
+2025-10-27 18:15:47 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 25 rows to mst_vouchertype_cirrusflink_private_limited
+2025-10-27 18:15:47 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_stock_item_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:15:47 | INFO     | app.core.sync_engine:_sync_table:364 - Table mst_stock_item_cirrusflink_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:15:47 | INFO     | app.core.postgres_client:create_table_from_csv:357 - Field count analysis: min=3, max=19, most_common=18
+2025-10-27 18:15:47 | INFO     | app.core.postgres_client:create_table_from_csv:377 - Created table mst_stock_item_cirrusflink_private_limited with 18 fields for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:15:47 | ERROR    | app.core.postgres_client:bulk_insert_csv:227 - Error bulk inserting into mst_stock_item_cirrusflink_private_limited: extra data after last expected column
+CONTEXT:  COPY mst_stock_item_cirrusflink_private_limited, line 205: ""55525653-d566-4e71-a126-89687b0e4a4f-00000244","964","+S24i-24" Monitor","Hardware"," Not Applicab..."
+
+2025-10-27 18:15:47 | ERROR    | app.core.sync_engine:_sync_table:387 - Error syncing table mst_stock_item_cirrusflink_private_limited: extra data after last expected column
+CONTEXT:  COPY mst_stock_item_cirrusflink_private_limited, line 205: ""55525653-d566-4e71-a126-89687b0e4a4f-00000244","964","+S24i-24" Monitor","Hardware"," Not Applicab..."
+
+2025-10-27 18:15:47 | ERROR    | app.core.sync_engine:perform_full_sync:172 - Full sync failed: extra data after last expected column
+CONTEXT:  COPY mst_stock_item_cirrusflink_private_limited, line 205: ""55525653-d566-4e71-a126-89687b0e4a4f-00000244","964","+S24i-24" Monitor","Hardware"," Not Applicab..."
+
+2025-10-27 18:16:06 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 18:16:06 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-27 18:16:06 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: None, to: None, truncate: False)
+2025-10-27 18:16:06 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:16:06 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-27 18:16:06 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_group_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:16:06 | INFO     | app.core.sync_engine:_sync_table:367 - Using existing table mst_group_cirrusflink_private_limited
+2025-10-27 18:16:06 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 35 rows into mst_group_cirrusflink_private_limited
+2025-10-27 18:16:06 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 35 rows to mst_group_cirrusflink_private_limited
+2025-10-27 18:16:06 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_ledger_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:16:06 | INFO     | app.core.sync_engine:_sync_table:367 - Using existing table mst_ledger_cirrusflink_private_limited
+2025-10-27 18:16:06 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 175 rows into mst_ledger_cirrusflink_private_limited
+2025-10-27 18:16:06 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 175 rows to mst_ledger_cirrusflink_private_limited
+2025-10-27 18:16:06 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_vouchertype_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:16:06 | INFO     | app.core.sync_engine:_sync_table:367 - Using existing table mst_vouchertype_cirrusflink_private_limited
+2025-10-27 18:16:06 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 25 rows into mst_vouchertype_cirrusflink_private_limited
+2025-10-27 18:16:06 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 25 rows to mst_vouchertype_cirrusflink_private_limited
+2025-10-27 18:16:06 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_stock_item_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:16:06 | INFO     | app.core.sync_engine:_sync_table:364 - Table mst_stock_item_cirrusflink_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:16:06 | INFO     | app.core.postgres_client:create_table_from_csv:357 - Field count analysis: min=3, max=19, most_common=18
+2025-10-27 18:16:06 | INFO     | app.core.postgres_client:create_table_from_csv:377 - Created table mst_stock_item_cirrusflink_private_limited with 18 fields for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:16:06 | ERROR    | app.core.postgres_client:bulk_insert_csv:227 - Error bulk inserting into mst_stock_item_cirrusflink_private_limited: extra data after last expected column
+CONTEXT:  COPY mst_stock_item_cirrusflink_private_limited, line 205: ""55525653-d566-4e71-a126-89687b0e4a4f-00000244","964","+S24i-24" Monitor","Hardware"," Not Applicab..."
+
+2025-10-27 18:16:06 | ERROR    | app.core.sync_engine:_sync_table:387 - Error syncing table mst_stock_item_cirrusflink_private_limited: extra data after last expected column
+CONTEXT:  COPY mst_stock_item_cirrusflink_private_limited, line 205: ""55525653-d566-4e71-a126-89687b0e4a4f-00000244","964","+S24i-24" Monitor","Hardware"," Not Applicab..."
+
+2025-10-27 18:16:06 | ERROR    | app.core.sync_engine:perform_full_sync:172 - Full sync failed: extra data after last expected column
+CONTEXT:  COPY mst_stock_item_cirrusflink_private_limited, line 205: ""55525653-d566-4e71-a126-89687b0e4a4f-00000244","964","+S24i-24" Monitor","Hardware"," Not Applicab..."
+
+2025-10-27 18:16:27 | INFO     | app.main:lifespan:28 - Shutting down Tally PostgreSQL Connector...
+2025-10-27 18:16:27 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-27 18:16:27 | INFO     | app.core.sync_engine:shutdown:54 - Sync engine shutdown
+2025-10-27 18:16:27 | INFO     | app.main:lifespan:31 - Application shut down successfully
+2025-10-27 18:16:29 | INFO     | app.main:lifespan:17 - Starting Tally PostgreSQL Connector...
+2025-10-27 18:16:29 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 18:16:29 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-27 18:16:29 | INFO     | app.main:lifespan:20 - Application started successfully
+2025-10-27 18:16:57 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: auto, to: auto, truncate: False)
+2025-10-27 18:16:57 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:16:57 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-27 18:16:57 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_group_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:16:57 | INFO     | app.core.sync_engine:_sync_table:367 - Using existing table mst_group_cirrusflink_private_limited
+2025-10-27 18:16:57 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 35 rows into mst_group_cirrusflink_private_limited
+2025-10-27 18:16:57 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 35 rows to mst_group_cirrusflink_private_limited
+2025-10-27 18:16:57 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_ledger_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:16:57 | INFO     | app.core.sync_engine:_sync_table:367 - Using existing table mst_ledger_cirrusflink_private_limited
+2025-10-27 18:16:58 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 175 rows into mst_ledger_cirrusflink_private_limited
+2025-10-27 18:16:58 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 175 rows to mst_ledger_cirrusflink_private_limited
+2025-10-27 18:16:58 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_vouchertype_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:16:58 | INFO     | app.core.sync_engine:_sync_table:367 - Using existing table mst_vouchertype_cirrusflink_private_limited
+2025-10-27 18:16:58 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 25 rows into mst_vouchertype_cirrusflink_private_limited
+2025-10-27 18:16:58 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 25 rows to mst_vouchertype_cirrusflink_private_limited
+2025-10-27 18:16:58 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_stock_item_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:16:58 | INFO     | app.core.sync_engine:_sync_table:367 - Using existing table mst_stock_item_cirrusflink_private_limited
+2025-10-27 18:16:58 | ERROR    | app.core.postgres_client:bulk_insert_csv:227 - Error bulk inserting into mst_stock_item_cirrusflink_private_limited: extra data after last expected column
+CONTEXT:  COPY mst_stock_item_cirrusflink_private_limited, line 205: ""55525653-d566-4e71-a126-89687b0e4a4f-00000244","964","+S24i-24" Monitor","Hardware"," Not Applicab..."
+
+2025-10-27 18:16:58 | ERROR    | app.core.sync_engine:_sync_table:387 - Error syncing table mst_stock_item_cirrusflink_private_limited: extra data after last expected column
+CONTEXT:  COPY mst_stock_item_cirrusflink_private_limited, line 205: ""55525653-d566-4e71-a126-89687b0e4a4f-00000244","964","+S24i-24" Monitor","Hardware"," Not Applicab..."
+
+2025-10-27 18:16:58 | ERROR    | app.core.sync_engine:perform_full_sync:172 - Full sync failed: extra data after last expected column
+CONTEXT:  COPY mst_stock_item_cirrusflink_private_limited, line 205: ""55525653-d566-4e71-a126-89687b0e4a4f-00000244","964","+S24i-24" Monitor","Hardware"," Not Applicab..."
+
+2025-10-27 18:47:19 | INFO     | app.main:lifespan:28 - Shutting down Tally PostgreSQL Connector...
+2025-10-27 18:47:19 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-27 18:47:19 | INFO     | app.core.sync_engine:shutdown:54 - Sync engine shutdown
+2025-10-27 18:47:19 | INFO     | app.main:lifespan:31 - Application shut down successfully
+2025-10-27 18:47:21 | INFO     | app.main:lifespan:17 - Starting Tally PostgreSQL Connector...
+2025-10-27 18:47:21 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 18:47:21 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-27 18:47:21 | INFO     | app.main:lifespan:20 - Application started successfully
+2025-10-27 18:47:37 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: auto, to: auto, truncate: False)
+2025-10-27 18:47:37 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:37 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-27 18:47:37 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_group_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:37 | INFO     | app.core.sync_engine:_sync_table:364 - Table mst_group_zenalyst_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:47:37 | INFO     | app.core.postgres_client:create_table_from_csv:357 - Field count analysis: min=8, max=9, most_common=9
+2025-10-27 18:47:37 | INFO     | app.core.postgres_client:create_table_from_csv:377 - Created table mst_group_zenalyst_private_limited with 9 fields for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:37 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 48 rows into mst_group_zenalyst_private_limited
+2025-10-27 18:47:37 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 48 rows to mst_group_zenalyst_private_limited
+2025-10-27 18:47:37 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_ledger_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:37 | INFO     | app.core.sync_engine:_sync_table:364 - Table mst_ledger_zenalyst_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:47:37 | INFO     | app.core.postgres_client:create_table_from_csv:357 - Field count analysis: min=8, max=20, most_common=13
+2025-10-27 18:47:37 | INFO     | app.core.postgres_client:create_table_from_csv:377 - Created table mst_ledger_zenalyst_private_limited with 13 fields for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:37 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 155 rows into mst_ledger_zenalyst_private_limited
+2025-10-27 18:47:37 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 155 rows to mst_ledger_zenalyst_private_limited
+2025-10-27 18:47:37 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_vouchertype_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:37 | INFO     | app.core.sync_engine:_sync_table:364 - Table mst_vouchertype_zenalyst_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:47:37 | INFO     | app.core.postgres_client:create_table_from_csv:357 - Field count analysis: min=7, max=7, most_common=7
+2025-10-27 18:47:37 | INFO     | app.core.postgres_client:create_table_from_csv:377 - Created table mst_vouchertype_zenalyst_private_limited with 7 fields for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:37 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 27 rows into mst_vouchertype_zenalyst_private_limited
+2025-10-27 18:47:37 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 27 rows to mst_vouchertype_zenalyst_private_limited
+2025-10-27 18:47:37 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_stock_item_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:38 | INFO     | app.core.sync_engine:_sync_table:364 - Table mst_stock_item_zenalyst_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:47:38 | INFO     | app.core.postgres_client:create_table_from_csv:357 - Field count analysis: min=17, max=18, most_common=17
+2025-10-27 18:47:38 | INFO     | app.core.postgres_client:create_table_from_csv:377 - Created table mst_stock_item_zenalyst_private_limited with 17 fields for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:38 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 3 rows into mst_stock_item_zenalyst_private_limited
+2025-10-27 18:47:38 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 3 rows to mst_stock_item_zenalyst_private_limited
+2025-10-27 18:47:38 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_cost_category_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:38 | INFO     | app.core.sync_engine:_sync_table:364 - Table mst_cost_category_zenalyst_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:47:38 | INFO     | app.core.postgres_client:create_table_from_csv:357 - Field count analysis: min=5, max=5, most_common=5
+2025-10-27 18:47:38 | INFO     | app.core.postgres_client:create_table_from_csv:377 - Created table mst_cost_category_zenalyst_private_limited with 5 fields for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:38 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 1 rows into mst_cost_category_zenalyst_private_limited
+2025-10-27 18:47:38 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 1 rows to mst_cost_category_zenalyst_private_limited
+2025-10-27 18:47:38 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_cost_centre_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:38 | INFO     | app.core.sync_engine:_sync_table:364 - Table mst_cost_centre_zenalyst_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:47:38 | INFO     | app.core.postgres_client:create_table_from_csv:357 - Field count analysis: min=4, max=5, most_common=5
+2025-10-27 18:47:38 | INFO     | app.core.postgres_client:create_table_from_csv:377 - Created table mst_cost_centre_zenalyst_private_limited with 5 fields for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:38 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 2 rows into mst_cost_centre_zenalyst_private_limited
+2025-10-27 18:47:38 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 2 rows to mst_cost_centre_zenalyst_private_limited
+2025-10-27 18:47:38 | INFO     | app.core.sync_engine:perform_full_sync:129 - Processing transaction tables...
+2025-10-27 18:47:38 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: trn_voucher_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:38 | INFO     | app.core.sync_engine:_sync_table:364 - Table trn_voucher_zenalyst_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:47:38 | INFO     | app.core.postgres_client:create_table_from_csv:357 - Field count analysis: min=7, max=7, most_common=7
+2025-10-27 18:47:38 | INFO     | app.core.postgres_client:create_table_from_csv:377 - Created table trn_voucher_zenalyst_private_limited with 7 fields for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:38 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 302 rows into trn_voucher_zenalyst_private_limited
+2025-10-27 18:47:38 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 302 rows to trn_voucher_zenalyst_private_limited
+2025-10-27 18:47:38 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: trn_accounting_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:38 | INFO     | app.core.sync_engine:_sync_table:359 - No data returned for table trn_accounting_zenalyst_private_limited
+2025-10-27 18:47:38 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: trn_inventory_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:38 | INFO     | app.core.sync_engine:_sync_table:359 - No data returned for table trn_inventory_zenalyst_private_limited
+2025-10-27 18:47:38 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: trn_cost_centre_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:38 | INFO     | app.core.sync_engine:_sync_table:359 - No data returned for table trn_cost_centre_zenalyst_private_limited
+2025-10-27 18:47:38 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: trn_bill_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:38 | INFO     | app.core.sync_engine:_sync_table:359 - No data returned for table trn_bill_zenalyst_private_limited
+2025-10-27 18:47:38 | INFO     | app.core.sync_engine:_update_sync_config:558 - Updated sync configuration
+2025-10-27 18:47:38 | INFO     | app.core.sync_engine:perform_full_sync:165 - Full sync completed successfully: {'success': True, 'mode': 'full', 'company': 'ZENALYST PRIVATE LIMITED', 'from_date': '2025-04-01', 'to_date': '2025-10-27', 'tables_synced': 11, 'total_rows': 538, 'duration_seconds': 1.65516, 'timestamp': '2025-10-27T18:47:38.999470'}
+2025-10-27 18:48:47 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: auto, to: auto, truncate: False)
+2025-10-27 18:48:47 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:47 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-27 18:48:47 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_group_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:47 | INFO     | app.core.sync_engine:_sync_table:367 - Using existing table mst_group_zenalyst_private_limited
+2025-10-27 18:48:47 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 48 rows into mst_group_zenalyst_private_limited
+2025-10-27 18:48:47 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 48 rows to mst_group_zenalyst_private_limited
+2025-10-27 18:48:47 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_ledger_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:367 - Using existing table mst_ledger_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 155 rows into mst_ledger_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 155 rows to mst_ledger_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_vouchertype_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:367 - Using existing table mst_vouchertype_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 27 rows into mst_vouchertype_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 27 rows to mst_vouchertype_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_stock_item_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:367 - Using existing table mst_stock_item_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 3 rows into mst_stock_item_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 3 rows to mst_stock_item_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_cost_category_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:367 - Using existing table mst_cost_category_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 1 rows into mst_cost_category_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 1 rows to mst_cost_category_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_cost_centre_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:367 - Using existing table mst_cost_centre_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 2 rows into mst_cost_centre_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 2 rows to mst_cost_centre_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:perform_full_sync:129 - Processing transaction tables...
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: trn_voucher_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:367 - Using existing table trn_voucher_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 302 rows into trn_voucher_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 302 rows to trn_voucher_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: trn_accounting_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:359 - No data returned for table trn_accounting_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: trn_inventory_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:359 - No data returned for table trn_inventory_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: trn_cost_centre_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:359 - No data returned for table trn_cost_centre_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: trn_bill_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:49 | INFO     | app.core.sync_engine:_sync_table:359 - No data returned for table trn_bill_zenalyst_private_limited
+2025-10-27 18:48:49 | INFO     | app.core.sync_engine:_update_sync_config:558 - Updated sync configuration
+2025-10-27 18:48:49 | INFO     | app.core.sync_engine:perform_full_sync:165 - Full sync completed successfully: {'success': True, 'mode': 'full', 'company': 'ZENALYST PRIVATE LIMITED', 'from_date': '2025-04-01', 'to_date': '2025-10-27', 'tables_synced': 11, 'total_rows': 538, 'duration_seconds': 1.168559, 'timestamp': '2025-10-27T18:48:49.022165'}
+2025-10-27 18:49:16 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 18:49:16 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-27 18:49:16 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: None, to: None, truncate: False)
+2025-10-27 18:49:16 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:16 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-27 18:49:16 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_group_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:16 | INFO     | app.core.sync_engine:_sync_table:367 - Using existing table mst_group_zenalyst_private_limited
+2025-10-27 18:49:16 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 48 rows into mst_group_zenalyst_private_limited
+2025-10-27 18:49:16 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 48 rows to mst_group_zenalyst_private_limited
+2025-10-27 18:49:16 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_ledger_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:16 | INFO     | app.core.sync_engine:_sync_table:367 - Using existing table mst_ledger_zenalyst_private_limited
+2025-10-27 18:49:16 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 155 rows into mst_ledger_zenalyst_private_limited
+2025-10-27 18:49:16 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 155 rows to mst_ledger_zenalyst_private_limited
+2025-10-27 18:49:16 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_vouchertype_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:16 | INFO     | app.core.sync_engine:_sync_table:367 - Using existing table mst_vouchertype_zenalyst_private_limited
+2025-10-27 18:49:16 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 27 rows into mst_vouchertype_zenalyst_private_limited
+2025-10-27 18:49:16 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 27 rows to mst_vouchertype_zenalyst_private_limited
+2025-10-27 18:49:16 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_stock_item_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:16 | INFO     | app.core.sync_engine:_sync_table:367 - Using existing table mst_stock_item_zenalyst_private_limited
+2025-10-27 18:49:16 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 3 rows into mst_stock_item_zenalyst_private_limited
+2025-10-27 18:49:16 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 3 rows to mst_stock_item_zenalyst_private_limited
+2025-10-27 18:49:16 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_cost_category_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:16 | INFO     | app.core.sync_engine:_sync_table:367 - Using existing table mst_cost_category_zenalyst_private_limited
+2025-10-27 18:49:17 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 1 rows into mst_cost_category_zenalyst_private_limited
+2025-10-27 18:49:17 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 1 rows to mst_cost_category_zenalyst_private_limited
+2025-10-27 18:49:17 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_cost_centre_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:17 | INFO     | app.core.sync_engine:_sync_table:367 - Using existing table mst_cost_centre_zenalyst_private_limited
+2025-10-27 18:49:17 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 2 rows into mst_cost_centre_zenalyst_private_limited
+2025-10-27 18:49:17 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 2 rows to mst_cost_centre_zenalyst_private_limited
+2025-10-27 18:49:17 | INFO     | app.core.sync_engine:perform_full_sync:129 - Processing transaction tables...
+2025-10-27 18:49:17 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: trn_voucher_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:17 | INFO     | app.core.sync_engine:_sync_table:367 - Using existing table trn_voucher_zenalyst_private_limited
+2025-10-27 18:49:17 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 302 rows into trn_voucher_zenalyst_private_limited
+2025-10-27 18:49:17 | INFO     | app.core.sync_engine:_sync_table:383 - Synced 302 rows to trn_voucher_zenalyst_private_limited
+2025-10-27 18:49:17 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: trn_accounting_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:17 | INFO     | app.core.sync_engine:_sync_table:359 - No data returned for table trn_accounting_zenalyst_private_limited
+2025-10-27 18:49:17 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: trn_inventory_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:17 | INFO     | app.core.sync_engine:_sync_table:359 - No data returned for table trn_inventory_zenalyst_private_limited
+2025-10-27 18:49:17 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: trn_cost_centre_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:17 | INFO     | app.core.sync_engine:_sync_table:359 - No data returned for table trn_cost_centre_zenalyst_private_limited
+2025-10-27 18:49:17 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: trn_bill_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:17 | INFO     | app.core.sync_engine:_sync_table:359 - No data returned for table trn_bill_zenalyst_private_limited
+2025-10-27 18:49:17 | INFO     | app.core.sync_engine:_update_sync_config:558 - Updated sync configuration
+2025-10-27 18:49:17 | INFO     | app.core.sync_engine:perform_full_sync:165 - Full sync completed successfully: {'success': True, 'mode': 'full', 'company': 'ZENALYST PRIVATE LIMITED', 'from_date': None, 'to_date': None, 'tables_synced': 11, 'total_rows': 538, 'duration_seconds': 1.077633, 'timestamp': '2025-10-27T18:49:17.688555'}
+2025-10-27 18:58:12 | INFO     | app.main:lifespan:17 - Starting Tally PostgreSQL Connector...
+2025-10-27 18:58:12 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 18:58:12 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-27 18:58:12 | INFO     | app.main:lifespan:20 - Application started successfully
+2025-10-27 18:58:12 | INFO     | app.main:lifespan:28 - Shutting down Tally PostgreSQL Connector...
+2025-10-27 18:58:12 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-27 18:58:12 | INFO     | app.core.sync_engine:shutdown:54 - Sync engine shutdown
+2025-10-27 18:58:12 | INFO     | app.main:lifespan:31 - Application shut down successfully
+2025-10-27 19:01:56 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 19:01:56 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-27 19:01:56 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_group_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd
+2025-10-27 19:01:57 | INFO     | app.core.sync_engine:_sync_table:359 - No data returned for table mst_group_leo_metal_craft_pvt_ltd
+2025-10-27 19:01:57 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-27 19:01:57 | INFO     | app.core.sync_engine:shutdown:54 - Sync engine shutdown
+2025-10-27 19:10:14 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 19:10:14 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-27 19:10:14 | INFO     | app.core.sync_engine:_sync_table:344 - Syncing table: mst_group_leo_metal_craft_pvt_ltd___from_1_apr_2016___from_1_apr_2017___from_1_apr_2018 for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:10:14 | ERROR    | app.core.postgres_client:table_exists:329 - Error checking table existence: identifier too long
+DETAIL:  Identifier must be less than 64 characters.
+2025-10-27 19:10:14 | INFO     | app.core.sync_engine:_sync_table:364 - Table mst_group_leo_metal_craft_pvt_ltd___from_1_apr_2016___from_1_apr_2017___from_1_apr_2018 does not exist, creating from CSV structure...
+2025-10-27 19:10:14 | INFO     | app.core.postgres_client:create_table_from_csv:357 - Field count analysis: min=8, max=9, most_common=9
+2025-10-27 19:10:14 | INFO     | app.core.postgres_client:create_table_from_csv:377 - Created table mst_group_leo_metal_craft_pvt_ltd___from_1_apr_2016___from_1_apr_2017___from_1_apr_2018 with 9 fields for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:10:14 | ERROR    | app.core.postgres_client:execute_query:106 - Error executing query: identifier too long
+DETAIL:  Identifier must be less than 64 characters.
+2025-10-27 19:10:14 | ERROR    | app.core.postgres_client:get_table_columns:312 - Error getting columns for mst_group_leo_metal_craft_pvt_ltd___from_1_apr_2016___from_1_apr_2017___from_1_apr_2018: identifier too long
+DETAIL:  Identifier must be less than 64 characters.
+2025-10-27 19:10:14 | ERROR    | app.core.postgres_client:bulk_insert_csv:227 - Error bulk inserting into mst_group_leo_metal_craft_pvt_ltd___from_1_apr_2016___from_1_apr_2017___from_1_apr_2018: identifier too long
+DETAIL:  Identifier must be less than 64 characters.
+2025-10-27 19:10:14 | ERROR    | app.core.sync_engine:_sync_table:387 - Error syncing table mst_group_leo_metal_craft_pvt_ltd___from_1_apr_2016___from_1_apr_2017___from_1_apr_2018: identifier too long
+DETAIL:  Identifier must be less than 64 characters.
+2025-10-27 19:10:14 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-27 19:10:14 | INFO     | app.core.sync_engine:shutdown:54 - Sync engine shutdown
+2025-10-27 19:11:26 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 19:11:26 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-27 19:11:26 | INFO     | app.core.sync_engine:perform_full_sync:79 - Starting full sync (from: None, to: None, truncate: False)
+2025-10-27 19:11:26 | INFO     | app.core.sync_engine:perform_full_sync:100 - Syncing company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:26 | INFO     | app.core.sync_engine:perform_full_sync:114 - Processing master tables...
+2025-10-27 19:11:26 | INFO     | app.core.sync_engine:_sync_table:350 - Syncing table: mst_group_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:26 | INFO     | app.core.sync_engine:_sync_table:370 - Table mst_group_leo_metal_craft_pvt_ltd does not exist, creating from CSV structure...
+2025-10-27 19:11:26 | INFO     | app.core.postgres_client:create_table_from_csv:357 - Field count analysis: min=8, max=9, most_common=9
+2025-10-27 19:11:26 | INFO     | app.core.postgres_client:create_table_from_csv:377 - Created table mst_group_leo_metal_craft_pvt_ltd with 9 fields for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:26 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 32 rows into mst_group_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:26 | INFO     | app.core.sync_engine:_sync_table:389 - Synced 32 rows to mst_group_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:26 | INFO     | app.core.sync_engine:_sync_table:350 - Syncing table: mst_ledger_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:27 | INFO     | app.core.sync_engine:_sync_table:370 - Table mst_ledger_leo_metal_craft_pvt_ltd does not exist, creating from CSV structure...
+2025-10-27 19:11:27 | INFO     | app.core.postgres_client:create_table_from_csv:357 - Field count analysis: min=11, max=19, most_common=19
+2025-10-27 19:11:27 | INFO     | app.core.postgres_client:create_table_from_csv:377 - Created table mst_ledger_leo_metal_craft_pvt_ltd with 19 fields for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:27 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 965 rows into mst_ledger_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:27 | INFO     | app.core.sync_engine:_sync_table:389 - Synced 965 rows to mst_ledger_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:27 | INFO     | app.core.sync_engine:_sync_table:350 - Syncing table: mst_vouchertype_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:27 | INFO     | app.core.sync_engine:_sync_table:370 - Table mst_vouchertype_leo_metal_craft_pvt_ltd does not exist, creating from CSV structure...
+2025-10-27 19:11:27 | INFO     | app.core.postgres_client:create_table_from_csv:357 - Field count analysis: min=7, max=7, most_common=7
+2025-10-27 19:11:27 | INFO     | app.core.postgres_client:create_table_from_csv:377 - Created table mst_vouchertype_leo_metal_craft_pvt_ltd with 7 fields for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:27 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 26 rows into mst_vouchertype_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:27 | INFO     | app.core.sync_engine:_sync_table:389 - Synced 26 rows to mst_vouchertype_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:27 | INFO     | app.core.sync_engine:_sync_table:350 - Syncing table: mst_stock_item_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:27 | INFO     | app.core.sync_engine:_sync_table:370 - Table mst_stock_item_leo_metal_craft_pvt_ltd does not exist, creating from CSV structure...
+2025-10-27 19:11:27 | INFO     | app.core.postgres_client:create_table_from_csv:357 - Field count analysis: min=17, max=17, most_common=17
+2025-10-27 19:11:27 | INFO     | app.core.postgres_client:create_table_from_csv:377 - Created table mst_stock_item_leo_metal_craft_pvt_ltd with 17 fields for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:27 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 7 rows into mst_stock_item_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:27 | INFO     | app.core.sync_engine:_sync_table:389 - Synced 7 rows to mst_stock_item_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:27 | INFO     | app.core.sync_engine:_sync_table:350 - Syncing table: mst_cost_category_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:27 | INFO     | app.core.sync_engine:_sync_table:370 - Table mst_cost_category_leo_metal_craft_pvt_ltd does not exist, creating from CSV structure...
+2025-10-27 19:11:27 | INFO     | app.core.postgres_client:create_table_from_csv:357 - Field count analysis: min=5, max=5, most_common=5
+2025-10-27 19:11:27 | INFO     | app.core.postgres_client:create_table_from_csv:377 - Created table mst_cost_category_leo_metal_craft_pvt_ltd with 5 fields for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:27 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 1 rows into mst_cost_category_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:27 | INFO     | app.core.sync_engine:_sync_table:389 - Synced 1 rows to mst_cost_category_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:27 | INFO     | app.core.sync_engine:_sync_table:350 - Syncing table: mst_cost_centre_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:27 | INFO     | app.core.sync_engine:_sync_table:365 - No data returned for table mst_cost_centre_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:27 | INFO     | app.core.sync_engine:perform_full_sync:129 - Processing transaction tables...
+2025-10-27 19:11:27 | INFO     | app.core.sync_engine:_sync_table:350 - Syncing table: trn_voucher_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:27 | INFO     | app.core.sync_engine:_sync_table:370 - Table trn_voucher_leo_metal_craft_pvt_ltd does not exist, creating from CSV structure...
+2025-10-27 19:11:27 | INFO     | app.core.postgres_client:create_table_from_csv:357 - Field count analysis: min=7, max=7, most_common=7
+2025-10-27 19:11:27 | INFO     | app.core.postgres_client:create_table_from_csv:377 - Created table trn_voucher_leo_metal_craft_pvt_ltd with 7 fields for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:27 | INFO     | app.core.postgres_client:bulk_insert_csv:219 - Bulk inserted 1451 rows into trn_voucher_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:27 | INFO     | app.core.sync_engine:_sync_table:389 - Synced 1451 rows to trn_voucher_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:27 | INFO     | app.core.sync_engine:_sync_table:350 - Syncing table: trn_accounting_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:27 | INFO     | app.core.sync_engine:_sync_table:365 - No data returned for table trn_accounting_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:27 | INFO     | app.core.sync_engine:_sync_table:350 - Syncing table: trn_inventory_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:28 | INFO     | app.core.sync_engine:_sync_table:365 - No data returned for table trn_inventory_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:28 | INFO     | app.core.sync_engine:_sync_table:350 - Syncing table: trn_cost_centre_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:28 | INFO     | app.core.sync_engine:_sync_table:365 - No data returned for table trn_cost_centre_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:28 | INFO     | app.core.sync_engine:_sync_table:350 - Syncing table: trn_bill_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:28 | INFO     | app.core.sync_engine:_sync_table:365 - No data returned for table trn_bill_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:28 | INFO     | app.core.sync_engine:_update_sync_config:564 - Updated sync configuration
+2025-10-27 19:11:28 | INFO     | app.core.sync_engine:perform_full_sync:165 - Full sync completed successfully: {'success': True, 'mode': 'full', 'company': 'Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)', 'from_date': None, 'to_date': None, 'tables_synced': 11, 'total_rows': 2482, 'duration_seconds': 1.854077, 'timestamp': '2025-10-27T19:11:28.552749'}
+2025-10-27 19:11:28 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-27 19:11:28 | INFO     | app.core.sync_engine:shutdown:54 - Sync engine shutdown
+2025-10-27 19:16:33 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 19:16:33 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-27 20:05:21 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 20:05:21 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-27 20:05:43 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 20:05:43 | INFO     | app.core.sync_engine:initialize:49 - Sync engine initialized
+2025-10-27 20:06:58 | ERROR    | app.core.tally_client:send_request:41 - Cannot connect to Tally at http://192.168.8.108:9000
+2025-10-27 20:10:04 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 20:10:04 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-27 20:11:12 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 20:11:12 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-27 20:11:50 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 20:11:50 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-27 20:12:07 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 20:12:07 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-27 20:14:29 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 20:14:29 | ERROR    | app.core.postgres_client:execute_query:106 - Error executing query: column "company_name" does not exist
+2025-10-27 20:14:29 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-27 20:16:57 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 20:16:57 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-27 20:17:34 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 20:17:34 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-27 20:23:49 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 20:23:49 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-27 20:24:13 | INFO     | app.core.postgres_client:initialize:57 - PostgreSQL connection pool initialized
+2025-10-27 20:24:13 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-29 15:37:45 | INFO     | app.main:lifespan:28 - Shutting down Tally PostgreSQL Connector...
+2025-10-29 15:37:45 | INFO     | app.core.postgres_client:close:70 - PostgreSQL connections closed
+2025-10-29 15:37:45 | INFO     | app.core.sync_engine:shutdown:54 - Sync engine shutdown
+2025-10-29 15:37:45 | INFO     | app.main:lifespan:31 - Application shut down successfully

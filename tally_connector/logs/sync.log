@@ -1,0 +1,612 @@
+2025-10-25 19:17:22 | INFO     | sync - Sync engine initialized
+2025-10-25 19:17:22 | INFO     | sync - Sync engine shutdown
+2025-10-25 19:18:00 | INFO     | sync - Sync engine initialized
+2025-10-25 19:25:29 | INFO     | sync - Sync engine shutdown
+2025-10-25 19:25:32 | INFO     | sync - Sync engine initialized
+2025-10-25 19:27:15 | INFO     | sync - Sync engine shutdown
+2025-10-25 19:28:33 | INFO     | sync - Sync engine initialized
+2025-10-25 19:52:28 | INFO     | sync - Sync engine shutdown
+2025-10-25 19:52:30 | INFO     | sync - Sync engine initialized
+2025-10-25 19:54:10 | INFO     | sync - Starting full sync (from: auto, to: auto, truncate: False)
+2025-10-25 19:54:10 | ERROR    | sync - Full sync failed: No active company found in Tally
+2025-10-25 20:25:28 | INFO     | sync - Sync engine shutdown
+2025-10-25 20:25:30 | INFO     | sync - Sync engine initialized
+2025-10-25 20:25:46 | INFO     | sync - Starting full sync (from: auto, to: auto, truncate: False)
+2025-10-25 20:25:46 | INFO     | sync - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:25:46 | INFO     | sync - Processing master tables...
+2025-10-25 20:25:46 | INFO     | sync - Syncing table: mst_group
+2025-10-25 20:25:46 | ERROR    | sync - Error syncing table mst_group: missing data for column "alterid"
+CONTEXT:  COPY mst_group, line 2: "2536"
+
+2025-10-25 20:25:46 | ERROR    | sync - Full sync failed: missing data for column "alterid"
+CONTEXT:  COPY mst_group, line 2: "2536"
+
+2025-10-25 20:29:10 | INFO     | sync - Sync engine initialized
+2025-10-25 20:29:25 | INFO     | sync - Sync engine initialized
+2025-10-25 20:29:25 | INFO     | sync - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:29:25 | INFO     | sync - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:29:25 | INFO     | sync - Processing master tables...
+2025-10-25 20:29:25 | INFO     | sync - Syncing table: mst_group
+2025-10-25 20:29:25 | ERROR    | sync - Error syncing table mst_group: value too long for type character varying(64)
+CONTEXT:  COPY mst_group, line 3, column guid: "8b86f164-1fb3-499a-886c-28646d73f210-0000000b,2525,Bank OD A/c,Loans (Liability),Bank OD A/c,0,0,1,0..."
+
+2025-10-25 20:29:25 | ERROR    | sync - Full sync failed: value too long for type character varying(64)
+CONTEXT:  COPY mst_group, line 3, column guid: "8b86f164-1fb3-499a-886c-28646d73f210-0000000b,2525,Bank OD A/c,Loans (Liability),Bank OD A/c,0,0,1,0..."
+
+2025-10-25 20:29:47 | INFO     | sync - Sync engine initialized
+2025-10-25 20:30:16 | INFO     | sync - Sync engine initialized
+2025-10-25 20:30:52 | INFO     | sync - Sync engine initialized
+2025-10-25 20:30:52 | INFO     | sync - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:30:53 | INFO     | sync - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:30:53 | INFO     | sync - Processing master tables...
+2025-10-25 20:30:53 | INFO     | sync - Syncing table: mst_group
+2025-10-25 20:30:53 | ERROR    | sync - Error syncing table mst_group: missing data for column "sort_position"
+CONTEXT:  COPY mst_group, line 2: ""8b86f164-1fb3-499a-886c-28646d73f210-0000000b","2525","Bank OD A/c","Loans (Liability)","0","0","1"..."
+
+2025-10-25 20:30:53 | ERROR    | sync - Full sync failed: missing data for column "sort_position"
+CONTEXT:  COPY mst_group, line 2: ""8b86f164-1fb3-499a-886c-28646d73f210-0000000b","2525","Bank OD A/c","Loans (Liability)","0","0","1"..."
+
+2025-10-25 20:31:30 | INFO     | sync - Sync engine initialized
+2025-10-25 20:31:42 | INFO     | sync - Sync engine initialized
+2025-10-25 20:32:11 | INFO     | sync - Sync engine initialized
+2025-10-25 20:32:26 | INFO     | sync - Sync engine initialized
+2025-10-25 20:32:42 | INFO     | sync - Sync engine initialized
+2025-10-25 20:32:42 | INFO     | sync - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:32:42 | INFO     | sync - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:32:42 | INFO     | sync - Processing master tables...
+2025-10-25 20:32:42 | INFO     | sync - Syncing table: mst_group
+2025-10-25 20:32:42 | WARNING  | sync - Table mst_group does not exist, skipping...
+2025-10-25 20:32:42 | INFO     | sync - Syncing table: mst_ledger
+2025-10-25 20:32:43 | ERROR    | sync - Error syncing table mst_ledger: invalid input syntax for type smallint: "500 GB SSD DRIVE"
+CONTEXT:  COPY mst_ledger, line 2, column is_revenue: "500 GB SSD DRIVE"
+
+2025-10-25 20:32:43 | ERROR    | sync - Full sync failed: invalid input syntax for type smallint: "500 GB SSD DRIVE"
+CONTEXT:  COPY mst_ledger, line 2, column is_revenue: "500 GB SSD DRIVE"
+
+2025-10-25 20:33:18 | INFO     | sync - Sync engine initialized
+2025-10-25 20:34:08 | INFO     | sync - Sync engine shutdown
+2025-10-25 20:34:10 | INFO     | sync - Sync engine initialized
+2025-10-25 20:34:24 | INFO     | sync - Starting full sync (from: auto, to: auto, truncate: False)
+2025-10-25 20:34:24 | INFO     | sync - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:34:24 | INFO     | sync - Processing master tables...
+2025-10-25 20:34:24 | INFO     | sync - Syncing table: mst_group
+2025-10-25 20:34:24 | WARNING  | sync - Table mst_group does not exist, skipping...
+2025-10-25 20:34:24 | INFO     | sync - Syncing table: mst_ledger
+2025-10-25 20:34:24 | ERROR    | sync - Error syncing table mst_ledger: invalid input syntax for type smallint: "500 GB SSD DRIVE"
+CONTEXT:  COPY mst_ledger, line 2, column is_revenue: "500 GB SSD DRIVE"
+
+2025-10-25 20:34:24 | ERROR    | sync - Full sync failed: invalid input syntax for type smallint: "500 GB SSD DRIVE"
+CONTEXT:  COPY mst_ledger, line 2, column is_revenue: "500 GB SSD DRIVE"
+
+2025-10-25 20:35:14 | INFO     | sync - Sync engine initialized
+2025-10-25 20:39:00 | INFO     | sync - Sync engine initialized
+2025-10-25 20:39:00 | INFO     | sync - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:39:00 | INFO     | sync - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:39:00 | INFO     | sync - Processing master tables...
+2025-10-25 20:39:00 | INFO     | sync - Syncing table: mst_group
+2025-10-25 20:39:01 | INFO     | sync - Table mst_group does not exist, creating from CSV structure...
+2025-10-25 20:39:01 | ERROR    | sync - Error syncing table mst_group: missing data for column "field_9"
+CONTEXT:  COPY mst_group, line 3: ""8b86f164-1fb3-499a-886c-28646d73f210-00000007","2521","Branch / Divisions","0","0","1","0","70""
+
+2025-10-25 20:39:01 | ERROR    | sync - Full sync failed: missing data for column "field_9"
+CONTEXT:  COPY mst_group, line 3: ""8b86f164-1fb3-499a-886c-28646d73f210-00000007","2521","Branch / Divisions","0","0","1","0","70""
+
+2025-10-25 20:39:24 | INFO     | sync - Sync engine initialized
+2025-10-25 20:39:24 | INFO     | sync - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:39:24 | INFO     | sync - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:39:24 | INFO     | sync - Processing master tables...
+2025-10-25 20:39:24 | INFO     | sync - Syncing table: mst_group
+2025-10-25 20:39:24 | INFO     | sync - Table mst_group does not exist, creating from CSV structure...
+2025-10-25 20:39:24 | ERROR    | sync - Error syncing table mst_group: column "field_9" of relation "mst_group" does not exist
+
+2025-10-25 20:39:24 | ERROR    | sync - Full sync failed: column "field_9" of relation "mst_group" does not exist
+
+2025-10-25 20:40:03 | INFO     | sync - Sync engine initialized
+2025-10-25 20:40:03 | INFO     | sync - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:41:24 | INFO     | sync - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:41:24 | INFO     | sync - Processing master tables...
+2025-10-25 20:41:24 | INFO     | sync - Syncing table: mst_group
+2025-10-25 20:41:24 | INFO     | sync - Table mst_group does not exist, creating from CSV structure...
+2025-10-25 20:41:24 | ERROR    | sync - Error syncing table mst_group: extra data after last expected column
+CONTEXT:  COPY mst_group, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-00000016","2536","Bank Accounts","Current Assets","0","1","1",..."
+
+2025-10-25 20:41:24 | ERROR    | sync - Full sync failed: extra data after last expected column
+CONTEXT:  COPY mst_group, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-00000016","2536","Bank Accounts","Current Assets","0","1","1",..."
+
+2025-10-25 20:42:21 | INFO     | sync - Sync engine initialized
+2025-10-25 20:42:21 | INFO     | sync - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:42:21 | INFO     | sync - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:42:21 | INFO     | sync - Processing master tables...
+2025-10-25 20:42:21 | INFO     | sync - Syncing table: mst_group
+2025-10-25 20:42:21 | INFO     | sync - Table mst_group does not exist, creating from CSV structure...
+2025-10-25 20:42:21 | INFO     | sync - Synced 47 rows to mst_group
+2025-10-25 20:42:21 | INFO     | sync - Syncing table: mst_ledger
+2025-10-25 20:42:21 | INFO     | sync - Using existing table mst_ledger
+2025-10-25 20:42:21 | ERROR    | sync - Error syncing table mst_ledger: missing data for column "is_revenue"
+CONTEXT:  COPY mst_ledger, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-000000f9","2600","365 SHAREDSPACE","Sundry Creditors","0","0",..."
+
+2025-10-25 20:42:21 | ERROR    | sync - Full sync failed: missing data for column "is_revenue"
+CONTEXT:  COPY mst_ledger, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-000000f9","2600","365 SHAREDSPACE","Sundry Creditors","0","0",..."
+
+2025-10-25 20:42:39 | INFO     | sync - Sync engine initialized
+2025-10-25 20:42:39 | INFO     | sync - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:42:39 | INFO     | sync - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:42:39 | INFO     | sync - Processing master tables...
+2025-10-25 20:42:39 | INFO     | sync - Syncing table: mst_group
+2025-10-25 20:42:39 | INFO     | sync - Table mst_group does not exist, creating from CSV structure...
+2025-10-25 20:42:39 | INFO     | sync - Synced 47 rows to mst_group
+2025-10-25 20:42:39 | INFO     | sync - Syncing table: mst_ledger
+2025-10-25 20:42:39 | INFO     | sync - Table mst_ledger does not exist, creating from CSV structure...
+2025-10-25 20:42:39 | ERROR    | sync - Error syncing table mst_ledger: missing data for column "field_9"
+CONTEXT:  COPY mst_ledger, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-000000f9","2600","365 SHAREDSPACE","Sundry Creditors","0","0",..."
+
+2025-10-25 20:42:39 | ERROR    | sync - Full sync failed: missing data for column "field_9"
+CONTEXT:  COPY mst_ledger, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-000000f9","2600","365 SHAREDSPACE","Sundry Creditors","0","0",..."
+
+2025-10-25 20:42:55 | INFO     | sync - Sync engine initialized
+2025-10-25 20:43:07 | INFO     | sync - Sync engine initialized
+2025-10-25 20:44:20 | INFO     | sync - Sync engine initialized
+2025-10-25 20:44:20 | INFO     | sync - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:44:20 | INFO     | sync - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:44:20 | INFO     | sync - Processing master tables...
+2025-10-25 20:44:20 | INFO     | sync - Syncing table: mst_group
+2025-10-25 20:44:21 | INFO     | sync - Using existing table mst_group
+2025-10-25 20:44:21 | ERROR    | sync - Error syncing table mst_group: extra data after last expected column
+CONTEXT:  COPY mst_group, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-00000016","2536","Bank Accounts","Current Assets","0","1","1",..."
+
+2025-10-25 20:44:21 | ERROR    | sync - Full sync failed: extra data after last expected column
+CONTEXT:  COPY mst_group, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-00000016","2536","Bank Accounts","Current Assets","0","1","1",..."
+
+2025-10-25 20:44:33 | INFO     | sync - Sync engine initialized
+2025-10-25 20:44:33 | INFO     | sync - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:44:33 | INFO     | sync - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:44:33 | INFO     | sync - Processing master tables...
+2025-10-25 20:44:33 | INFO     | sync - Syncing table: mst_group
+2025-10-25 20:44:34 | INFO     | sync - Table mst_group does not exist, creating from CSV structure...
+2025-10-25 20:44:34 | ERROR    | sync - Error syncing table mst_group: extra data after last expected column
+CONTEXT:  COPY mst_group, line 18: ""8b86f164-1fb3-499a-886c-28646d73f210-00000004","2518","Fixed Assets","0","1","1","0","40"",""
+"8b86..."
+
+2025-10-25 20:44:34 | ERROR    | sync - Full sync failed: extra data after last expected column
+CONTEXT:  COPY mst_group, line 18: ""8b86f164-1fb3-499a-886c-28646d73f210-00000004","2518","Fixed Assets","0","1","1","0","40"",""
+"8b86..."
+
+2025-10-25 20:46:44 | INFO     | sync - Sync engine shutdown
+2025-10-25 20:46:47 | INFO     | sync - Sync engine initialized
+2025-10-25 20:47:00 | INFO     | sync - Starting full sync (from: auto, to: auto, truncate: False)
+2025-10-25 20:47:00 | INFO     | sync - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:47:00 | INFO     | sync - Processing master tables...
+2025-10-25 20:47:00 | INFO     | sync - Syncing table: mst_group
+2025-10-25 20:47:00 | INFO     | sync - Using existing table mst_group
+2025-10-25 20:47:00 | ERROR    | sync - Error syncing table mst_group: extra data after last expected column
+CONTEXT:  COPY mst_group, line 18: ""8b86f164-1fb3-499a-886c-28646d73f210-00000004","2518","Fixed Assets","0","1","1","0","40"",""
+"8b86..."
+
+2025-10-25 20:47:00 | ERROR    | sync - Full sync failed: extra data after last expected column
+CONTEXT:  COPY mst_group, line 18: ""8b86f164-1fb3-499a-886c-28646d73f210-00000004","2518","Fixed Assets","0","1","1","0","40"",""
+"8b86..."
+
+2025-10-25 20:48:47 | INFO     | sync - Sync engine initialized
+2025-10-25 20:48:47 | INFO     | sync - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:48:47 | INFO     | sync - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:48:47 | INFO     | sync - Processing master tables...
+2025-10-25 20:48:47 | INFO     | sync - Syncing table: mst_group
+2025-10-25 20:48:48 | INFO     | sync - Table mst_group does not exist, creating from CSV structure...
+2025-10-25 20:48:48 | ERROR    | sync - Error syncing table mst_group: syntax error at or near ")"
+LINE 3: ...H (FORMAT CSV, HEADER FALSE, NULL '', FORCE_NULL (), ENCODIN...
+                                                             ^
+
+2025-10-25 20:48:48 | ERROR    | sync - Full sync failed: syntax error at or near ")"
+LINE 3: ...H (FORMAT CSV, HEADER FALSE, NULL '', FORCE_NULL (), ENCODIN...
+                                                             ^
+
+2025-10-25 20:49:10 | INFO     | sync - Sync engine initialized
+2025-10-25 20:49:10 | INFO     | sync - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:49:11 | INFO     | sync - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:49:11 | INFO     | sync - Processing master tables...
+2025-10-25 20:49:11 | INFO     | sync - Syncing table: mst_group
+2025-10-25 20:49:11 | INFO     | sync - Table mst_group does not exist, creating from CSV structure...
+2025-10-25 20:49:11 | ERROR    | sync - Error syncing table mst_group: missing data for column "field_9"
+CONTEXT:  COPY mst_group, line 3: ""8b86f164-1fb3-499a-886c-28646d73f210-00000007","2521","Branch / Divisions","0","0","1","0","70""
+
+2025-10-25 20:49:11 | ERROR    | sync - Full sync failed: missing data for column "field_9"
+CONTEXT:  COPY mst_group, line 3: ""8b86f164-1fb3-499a-886c-28646d73f210-00000007","2521","Branch / Divisions","0","0","1","0","70""
+
+2025-10-25 20:49:56 | INFO     | sync - Sync engine initialized
+2025-10-25 20:49:56 | INFO     | sync - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:49:56 | INFO     | sync - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:49:56 | INFO     | sync - Processing master tables...
+2025-10-25 20:49:56 | INFO     | sync - Syncing table: mst_group
+2025-10-25 20:49:57 | INFO     | sync - Table mst_group does not exist, creating from CSV structure...
+2025-10-25 20:49:57 | INFO     | sync - Synced 47 rows to mst_group
+2025-10-25 20:49:57 | INFO     | sync - Syncing table: mst_ledger
+2025-10-25 20:49:57 | INFO     | sync - Table mst_ledger does not exist, creating from CSV structure...
+2025-10-25 20:49:57 | INFO     | sync - Synced 154 rows to mst_ledger
+2025-10-25 20:49:57 | INFO     | sync - Syncing table: mst_vouchertype
+2025-10-25 20:49:57 | INFO     | sync - Table mst_vouchertype does not exist, creating from CSV structure...
+2025-10-25 20:49:57 | INFO     | sync - Synced 27 rows to mst_vouchertype
+2025-10-25 20:49:57 | INFO     | sync - Syncing table: mst_stock_item
+2025-10-25 20:49:57 | INFO     | sync - Table mst_stock_item does not exist, creating from CSV structure...
+2025-10-25 20:49:57 | INFO     | sync - Synced 3 rows to mst_stock_item
+2025-10-25 20:49:57 | INFO     | sync - Syncing table: mst_cost_category
+2025-10-25 20:49:57 | INFO     | sync - Table mst_cost_category does not exist, creating from CSV structure...
+2025-10-25 20:49:57 | INFO     | sync - Synced 1 rows to mst_cost_category
+2025-10-25 20:49:57 | INFO     | sync - Syncing table: mst_cost_centre
+2025-10-25 20:49:57 | INFO     | sync - Table mst_cost_centre does not exist, creating from CSV structure...
+2025-10-25 20:49:57 | INFO     | sync - Synced 2 rows to mst_cost_centre
+2025-10-25 20:49:57 | INFO     | sync - Processing transaction tables...
+2025-10-25 20:49:57 | INFO     | sync - Syncing table: trn_voucher
+2025-10-25 20:49:57 | INFO     | sync - Using existing table trn_voucher
+2025-10-25 20:49:57 | ERROR    | sync - Error syncing table trn_voucher: missing data for column "reference_date"
+CONTEXT:  COPY trn_voucher, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-000000b7","0","2025-05-01","Journal","57","�","0""
+
+2025-10-25 20:49:57 | ERROR    | sync - Full sync failed: missing data for column "reference_date"
+CONTEXT:  COPY trn_voucher, line 1: ""8b86f164-1fb3-499a-886c-28646d73f210-000000b7","0","2025-05-01","Journal","57","�","0""
+
+2025-10-25 20:50:15 | INFO     | sync - Sync engine initialized
+2025-10-25 20:50:15 | INFO     | sync - Starting full sync (from: None, to: None, truncate: False)
+2025-10-25 20:50:51 | INFO     | sync - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-25 20:50:51 | INFO     | sync - Processing master tables...
+2025-10-25 20:50:51 | INFO     | sync - Syncing table: mst_group
+2025-10-25 20:50:51 | INFO     | sync - Using existing table mst_group
+2025-10-25 20:50:51 | INFO     | sync - Synced 47 rows to mst_group
+2025-10-25 20:50:51 | INFO     | sync - Syncing table: mst_ledger
+2025-10-25 20:50:51 | INFO     | sync - Using existing table mst_ledger
+2025-10-25 20:50:51 | INFO     | sync - Synced 154 rows to mst_ledger
+2025-10-25 20:50:51 | INFO     | sync - Syncing table: mst_vouchertype
+2025-10-25 20:50:51 | INFO     | sync - Using existing table mst_vouchertype
+2025-10-25 20:50:51 | INFO     | sync - Synced 27 rows to mst_vouchertype
+2025-10-25 20:50:51 | INFO     | sync - Syncing table: mst_stock_item
+2025-10-25 20:50:51 | INFO     | sync - Using existing table mst_stock_item
+2025-10-25 20:50:51 | INFO     | sync - Synced 3 rows to mst_stock_item
+2025-10-25 20:50:51 | INFO     | sync - Syncing table: mst_cost_category
+2025-10-25 20:50:51 | INFO     | sync - Using existing table mst_cost_category
+2025-10-25 20:50:51 | INFO     | sync - Synced 1 rows to mst_cost_category
+2025-10-25 20:50:51 | INFO     | sync - Syncing table: mst_cost_centre
+2025-10-25 20:50:51 | INFO     | sync - Using existing table mst_cost_centre
+2025-10-25 20:50:51 | INFO     | sync - Synced 2 rows to mst_cost_centre
+2025-10-25 20:50:51 | INFO     | sync - Processing transaction tables...
+2025-10-25 20:50:51 | INFO     | sync - Syncing table: trn_voucher
+2025-10-25 20:50:51 | INFO     | sync - Table trn_voucher does not exist, creating from CSV structure...
+2025-10-25 20:50:51 | INFO     | sync - Synced 294 rows to trn_voucher
+2025-10-25 20:50:51 | INFO     | sync - Syncing table: trn_accounting
+2025-10-25 20:50:51 | INFO     | sync - No data returned for table trn_accounting
+2025-10-25 20:50:51 | INFO     | sync - Syncing table: trn_inventory
+2025-10-25 20:50:51 | INFO     | sync - No data returned for table trn_inventory
+2025-10-25 20:50:51 | INFO     | sync - Syncing table: trn_cost_centre
+2025-10-25 20:50:51 | INFO     | sync - No data returned for table trn_cost_centre
+2025-10-25 20:50:51 | INFO     | sync - Syncing table: trn_bill
+2025-10-25 20:50:52 | INFO     | sync - No data returned for table trn_bill
+2025-10-25 20:50:52 | INFO     | sync - Updated sync configuration
+2025-10-25 20:50:52 | INFO     | sync - Full sync completed successfully: {'success': True, 'mode': 'full', 'company': 'ZENALYST PRIVATE LIMITED', 'from_date': None, 'to_date': None, 'tables_synced': 11, 'total_rows': 528, 'duration_seconds': 36.338839, 'timestamp': '2025-10-25T20:50:52.087268'}
+2025-10-27 17:54:33 | INFO     | sync - Sync engine shutdown
+2025-10-27 17:54:36 | INFO     | sync - Sync engine initialized
+2025-10-27 17:58:43 | INFO     | sync - Sync engine initialized
+2025-10-27 17:58:43 | INFO     | sync - Starting full sync (from: None, to: None, truncate: False)
+2025-10-27 17:58:43 | INFO     | sync - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-27 17:58:43 | INFO     | sync - Processing master tables...
+2025-10-27 17:58:43 | INFO     | sync - Syncing table: mst_group
+2025-10-27 17:58:43 | INFO     | sync - Using existing table mst_group
+2025-10-27 17:58:44 | INFO     | sync - Synced 48 rows to mst_group
+2025-10-27 17:58:44 | INFO     | sync - Syncing table: mst_ledger
+2025-10-27 17:58:44 | INFO     | sync - Using existing table mst_ledger
+2025-10-27 17:58:44 | INFO     | sync - Synced 156 rows to mst_ledger
+2025-10-27 17:58:44 | INFO     | sync - Syncing table: mst_vouchertype
+2025-10-27 17:58:44 | INFO     | sync - Using existing table mst_vouchertype
+2025-10-27 17:58:44 | INFO     | sync - Synced 27 rows to mst_vouchertype
+2025-10-27 17:58:44 | INFO     | sync - Syncing table: mst_stock_item
+2025-10-27 17:58:44 | INFO     | sync - Using existing table mst_stock_item
+2025-10-27 17:58:44 | INFO     | sync - Synced 3 rows to mst_stock_item
+2025-10-27 17:58:44 | INFO     | sync - Syncing table: mst_cost_category
+2025-10-27 17:58:44 | INFO     | sync - Using existing table mst_cost_category
+2025-10-27 17:58:44 | INFO     | sync - Synced 1 rows to mst_cost_category
+2025-10-27 17:58:44 | INFO     | sync - Syncing table: mst_cost_centre
+2025-10-27 17:58:44 | INFO     | sync - Using existing table mst_cost_centre
+2025-10-27 17:58:44 | INFO     | sync - Synced 2 rows to mst_cost_centre
+2025-10-27 17:58:44 | INFO     | sync - Processing transaction tables...
+2025-10-27 17:58:44 | INFO     | sync - Syncing table: trn_voucher
+2025-10-27 17:58:44 | INFO     | sync - Using existing table trn_voucher
+2025-10-27 17:58:44 | INFO     | sync - Synced 302 rows to trn_voucher
+2025-10-27 17:58:44 | INFO     | sync - Syncing table: trn_accounting
+2025-10-27 17:58:45 | INFO     | sync - No data returned for table trn_accounting
+2025-10-27 17:58:45 | INFO     | sync - Syncing table: trn_inventory
+2025-10-27 17:58:45 | INFO     | sync - No data returned for table trn_inventory
+2025-10-27 17:58:45 | INFO     | sync - Syncing table: trn_cost_centre
+2025-10-27 17:58:45 | INFO     | sync - No data returned for table trn_cost_centre
+2025-10-27 17:58:45 | INFO     | sync - Syncing table: trn_bill
+2025-10-27 17:58:45 | INFO     | sync - No data returned for table trn_bill
+2025-10-27 17:58:45 | INFO     | sync - Updated sync configuration
+2025-10-27 17:58:45 | INFO     | sync - Full sync completed successfully: {'success': True, 'mode': 'full', 'company': 'ZENALYST PRIVATE LIMITED', 'from_date': None, 'to_date': None, 'tables_synced': 11, 'total_rows': 539, 'duration_seconds': 1.934861, 'timestamp': '2025-10-27T17:58:45.731859'}
+2025-10-27 17:59:45 | INFO     | sync - Starting full sync (from: auto, to: auto, truncate: False)
+2025-10-27 17:59:45 | INFO     | sync - Syncing company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 17:59:45 | INFO     | sync - Processing master tables...
+2025-10-27 17:59:45 | INFO     | sync - Syncing table: mst_group
+2025-10-27 17:59:46 | INFO     | sync - Using existing table mst_group
+2025-10-27 17:59:46 | INFO     | sync - Synced 35 rows to mst_group
+2025-10-27 17:59:46 | INFO     | sync - Syncing table: mst_ledger
+2025-10-27 17:59:46 | INFO     | sync - Using existing table mst_ledger
+2025-10-27 17:59:46 | INFO     | sync - Synced 175 rows to mst_ledger
+2025-10-27 17:59:46 | INFO     | sync - Syncing table: mst_vouchertype
+2025-10-27 17:59:46 | INFO     | sync - Using existing table mst_vouchertype
+2025-10-27 17:59:46 | INFO     | sync - Synced 25 rows to mst_vouchertype
+2025-10-27 17:59:46 | INFO     | sync - Syncing table: mst_stock_item
+2025-10-27 17:59:46 | INFO     | sync - Using existing table mst_stock_item
+2025-10-27 17:59:46 | ERROR    | sync - Error syncing table mst_stock_item: missing data for column "field_4"
+CONTEXT:  COPY mst_stock_item, line 1: ""55525653-d566-4e71-a126-89687b0e4a4f-0000018c","650","12 Model box, 3 socket, 1 Switch plate and ci..."
+
+2025-10-27 17:59:46 | ERROR    | sync - Full sync failed: missing data for column "field_4"
+CONTEXT:  COPY mst_stock_item, line 1: ""55525653-d566-4e71-a126-89687b0e4a4f-0000018c","650","12 Model box, 3 socket, 1 Switch plate and ci..."
+
+2025-10-27 18:03:51 | INFO     | sync - Sync engine initialized
+2025-10-27 18:04:09 | INFO     | sync - Sync engine initialized
+2025-10-27 18:04:09 | INFO     | sync - Starting full sync (from: None, to: None, truncate: False)
+2025-10-27 18:04:09 | INFO     | sync - Syncing company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:04:09 | INFO     | sync - Processing master tables...
+2025-10-27 18:04:09 | INFO     | sync - Syncing table: mst_group
+2025-10-27 18:04:09 | INFO     | sync - Using existing table mst_group
+2025-10-27 18:04:09 | INFO     | sync - Synced 35 rows to mst_group
+2025-10-27 18:04:09 | INFO     | sync - Syncing table: mst_ledger
+2025-10-27 18:04:09 | INFO     | sync - Using existing table mst_ledger
+2025-10-27 18:04:09 | INFO     | sync - Synced 175 rows to mst_ledger
+2025-10-27 18:04:09 | INFO     | sync - Syncing table: mst_vouchertype
+2025-10-27 18:04:09 | INFO     | sync - Using existing table mst_vouchertype
+2025-10-27 18:04:09 | INFO     | sync - Synced 25 rows to mst_vouchertype
+2025-10-27 18:04:09 | INFO     | sync - Syncing table: mst_stock_item
+2025-10-27 18:04:09 | INFO     | sync - Table mst_stock_item does not exist, creating from CSV structure...
+2025-10-27 18:04:09 | ERROR    | sync - Error syncing table mst_stock_item: extra data after last expected column
+CONTEXT:  COPY mst_stock_item, line 171: ""55525653-d566-4e71-a126-89687b0e4a4f-00000274","1012","EnGenius EWS356-FIT 2x2 Enterprise grade Ind..."
+
+2025-10-27 18:04:09 | ERROR    | sync - Full sync failed: extra data after last expected column
+CONTEXT:  COPY mst_stock_item, line 171: ""55525653-d566-4e71-a126-89687b0e4a4f-00000274","1012","EnGenius EWS356-FIT 2x2 Enterprise grade Ind..."
+
+2025-10-27 18:04:29 | INFO     | sync - Sync engine initialized
+2025-10-27 18:14:47 | INFO     | sync - Sync engine initialized
+2025-10-27 18:14:47 | INFO     | sync - Starting full sync (from: None, to: None, truncate: False)
+2025-10-27 18:14:47 | INFO     | sync - Syncing company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:14:47 | INFO     | sync - Processing master tables...
+2025-10-27 18:14:47 | INFO     | sync - Syncing table: mst_group_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:14:47 | INFO     | sync - Table mst_group_cirrusflink_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:14:47 | ERROR    | sync - Error syncing table mst_group_cirrusflink_private_limited: syntax error at or near ")"
+LINE 2: ...        COPY public.mst_group_cirrusflink_private_limited ()
+                                                                      ^
+
+2025-10-27 18:14:47 | ERROR    | sync - Full sync failed: syntax error at or near ")"
+LINE 2: ...        COPY public.mst_group_cirrusflink_private_limited ()
+                                                                      ^
+
+2025-10-27 18:15:18 | INFO     | sync - Sync engine initialized
+2025-10-27 18:15:18 | INFO     | sync - Starting full sync (from: None, to: None, truncate: False)
+2025-10-27 18:15:18 | INFO     | sync - Syncing company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:15:18 | INFO     | sync - Processing master tables...
+2025-10-27 18:15:18 | INFO     | sync - Syncing table: mst_group_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:15:18 | INFO     | sync - Table mst_group_cirrusflink_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:15:18 | ERROR    | sync - Error syncing table mst_group_cirrusflink_private_limited: unterminated CSV quoted field
+CONTEXT:  COPY mst_group_cirrusflink_private_limited, line 35: ""55525653-d566-4e71-a126-89687b0e4a4f-00000009","10","Suspense A/c","0","0","1","0","90"",""
+"555256..."
+
+2025-10-27 18:15:18 | ERROR    | sync - Full sync failed: unterminated CSV quoted field
+CONTEXT:  COPY mst_group_cirrusflink_private_limited, line 35: ""55525653-d566-4e71-a126-89687b0e4a4f-00000009","10","Suspense A/c","0","0","1","0","90"",""
+"555256..."
+
+2025-10-27 18:15:47 | INFO     | sync - Sync engine initialized
+2025-10-27 18:15:47 | INFO     | sync - Starting full sync (from: None, to: None, truncate: False)
+2025-10-27 18:15:47 | INFO     | sync - Syncing company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:15:47 | INFO     | sync - Processing master tables...
+2025-10-27 18:15:47 | INFO     | sync - Syncing table: mst_group_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:15:47 | INFO     | sync - Table mst_group_cirrusflink_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:15:47 | INFO     | sync - Synced 35 rows to mst_group_cirrusflink_private_limited
+2025-10-27 18:15:47 | INFO     | sync - Syncing table: mst_ledger_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:15:47 | INFO     | sync - Table mst_ledger_cirrusflink_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:15:47 | INFO     | sync - Synced 175 rows to mst_ledger_cirrusflink_private_limited
+2025-10-27 18:15:47 | INFO     | sync - Syncing table: mst_vouchertype_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:15:47 | INFO     | sync - Table mst_vouchertype_cirrusflink_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:15:47 | INFO     | sync - Synced 25 rows to mst_vouchertype_cirrusflink_private_limited
+2025-10-27 18:15:47 | INFO     | sync - Syncing table: mst_stock_item_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:15:47 | INFO     | sync - Table mst_stock_item_cirrusflink_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:15:47 | ERROR    | sync - Error syncing table mst_stock_item_cirrusflink_private_limited: extra data after last expected column
+CONTEXT:  COPY mst_stock_item_cirrusflink_private_limited, line 205: ""55525653-d566-4e71-a126-89687b0e4a4f-00000244","964","+S24i-24" Monitor","Hardware"," Not Applicab..."
+
+2025-10-27 18:15:47 | ERROR    | sync - Full sync failed: extra data after last expected column
+CONTEXT:  COPY mst_stock_item_cirrusflink_private_limited, line 205: ""55525653-d566-4e71-a126-89687b0e4a4f-00000244","964","+S24i-24" Monitor","Hardware"," Not Applicab..."
+
+2025-10-27 18:16:06 | INFO     | sync - Sync engine initialized
+2025-10-27 18:16:06 | INFO     | sync - Starting full sync (from: None, to: None, truncate: False)
+2025-10-27 18:16:06 | INFO     | sync - Syncing company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:16:06 | INFO     | sync - Processing master tables...
+2025-10-27 18:16:06 | INFO     | sync - Syncing table: mst_group_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:16:06 | INFO     | sync - Using existing table mst_group_cirrusflink_private_limited
+2025-10-27 18:16:06 | INFO     | sync - Synced 35 rows to mst_group_cirrusflink_private_limited
+2025-10-27 18:16:06 | INFO     | sync - Syncing table: mst_ledger_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:16:06 | INFO     | sync - Using existing table mst_ledger_cirrusflink_private_limited
+2025-10-27 18:16:06 | INFO     | sync - Synced 175 rows to mst_ledger_cirrusflink_private_limited
+2025-10-27 18:16:06 | INFO     | sync - Syncing table: mst_vouchertype_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:16:06 | INFO     | sync - Using existing table mst_vouchertype_cirrusflink_private_limited
+2025-10-27 18:16:06 | INFO     | sync - Synced 25 rows to mst_vouchertype_cirrusflink_private_limited
+2025-10-27 18:16:06 | INFO     | sync - Syncing table: mst_stock_item_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:16:06 | INFO     | sync - Table mst_stock_item_cirrusflink_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:16:06 | ERROR    | sync - Error syncing table mst_stock_item_cirrusflink_private_limited: extra data after last expected column
+CONTEXT:  COPY mst_stock_item_cirrusflink_private_limited, line 205: ""55525653-d566-4e71-a126-89687b0e4a4f-00000244","964","+S24i-24" Monitor","Hardware"," Not Applicab..."
+
+2025-10-27 18:16:06 | ERROR    | sync - Full sync failed: extra data after last expected column
+CONTEXT:  COPY mst_stock_item_cirrusflink_private_limited, line 205: ""55525653-d566-4e71-a126-89687b0e4a4f-00000244","964","+S24i-24" Monitor","Hardware"," Not Applicab..."
+
+2025-10-27 18:16:27 | INFO     | sync - Sync engine shutdown
+2025-10-27 18:16:29 | INFO     | sync - Sync engine initialized
+2025-10-27 18:16:57 | INFO     | sync - Starting full sync (from: auto, to: auto, truncate: False)
+2025-10-27 18:16:57 | INFO     | sync - Syncing company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:16:57 | INFO     | sync - Processing master tables...
+2025-10-27 18:16:57 | INFO     | sync - Syncing table: mst_group_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:16:57 | INFO     | sync - Using existing table mst_group_cirrusflink_private_limited
+2025-10-27 18:16:57 | INFO     | sync - Synced 35 rows to mst_group_cirrusflink_private_limited
+2025-10-27 18:16:57 | INFO     | sync - Syncing table: mst_ledger_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:16:57 | INFO     | sync - Using existing table mst_ledger_cirrusflink_private_limited
+2025-10-27 18:16:58 | INFO     | sync - Synced 175 rows to mst_ledger_cirrusflink_private_limited
+2025-10-27 18:16:58 | INFO     | sync - Syncing table: mst_vouchertype_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:16:58 | INFO     | sync - Using existing table mst_vouchertype_cirrusflink_private_limited
+2025-10-27 18:16:58 | INFO     | sync - Synced 25 rows to mst_vouchertype_cirrusflink_private_limited
+2025-10-27 18:16:58 | INFO     | sync - Syncing table: mst_stock_item_cirrusflink_private_limited for company: CIRRUSFLINK PRIVATE LIMITED
+2025-10-27 18:16:58 | INFO     | sync - Using existing table mst_stock_item_cirrusflink_private_limited
+2025-10-27 18:16:58 | ERROR    | sync - Error syncing table mst_stock_item_cirrusflink_private_limited: extra data after last expected column
+CONTEXT:  COPY mst_stock_item_cirrusflink_private_limited, line 205: ""55525653-d566-4e71-a126-89687b0e4a4f-00000244","964","+S24i-24" Monitor","Hardware"," Not Applicab..."
+
+2025-10-27 18:16:58 | ERROR    | sync - Full sync failed: extra data after last expected column
+CONTEXT:  COPY mst_stock_item_cirrusflink_private_limited, line 205: ""55525653-d566-4e71-a126-89687b0e4a4f-00000244","964","+S24i-24" Monitor","Hardware"," Not Applicab..."
+
+2025-10-27 18:47:19 | INFO     | sync - Sync engine shutdown
+2025-10-27 18:47:21 | INFO     | sync - Sync engine initialized
+2025-10-27 18:47:37 | INFO     | sync - Starting full sync (from: auto, to: auto, truncate: False)
+2025-10-27 18:47:37 | INFO     | sync - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:37 | INFO     | sync - Processing master tables...
+2025-10-27 18:47:37 | INFO     | sync - Syncing table: mst_group_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:37 | INFO     | sync - Table mst_group_zenalyst_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:47:37 | INFO     | sync - Synced 48 rows to mst_group_zenalyst_private_limited
+2025-10-27 18:47:37 | INFO     | sync - Syncing table: mst_ledger_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:37 | INFO     | sync - Table mst_ledger_zenalyst_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:47:37 | INFO     | sync - Synced 155 rows to mst_ledger_zenalyst_private_limited
+2025-10-27 18:47:37 | INFO     | sync - Syncing table: mst_vouchertype_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:37 | INFO     | sync - Table mst_vouchertype_zenalyst_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:47:37 | INFO     | sync - Synced 27 rows to mst_vouchertype_zenalyst_private_limited
+2025-10-27 18:47:37 | INFO     | sync - Syncing table: mst_stock_item_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:38 | INFO     | sync - Table mst_stock_item_zenalyst_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:47:38 | INFO     | sync - Synced 3 rows to mst_stock_item_zenalyst_private_limited
+2025-10-27 18:47:38 | INFO     | sync - Syncing table: mst_cost_category_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:38 | INFO     | sync - Table mst_cost_category_zenalyst_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:47:38 | INFO     | sync - Synced 1 rows to mst_cost_category_zenalyst_private_limited
+2025-10-27 18:47:38 | INFO     | sync - Syncing table: mst_cost_centre_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:38 | INFO     | sync - Table mst_cost_centre_zenalyst_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:47:38 | INFO     | sync - Synced 2 rows to mst_cost_centre_zenalyst_private_limited
+2025-10-27 18:47:38 | INFO     | sync - Processing transaction tables...
+2025-10-27 18:47:38 | INFO     | sync - Syncing table: trn_voucher_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:38 | INFO     | sync - Table trn_voucher_zenalyst_private_limited does not exist, creating from CSV structure...
+2025-10-27 18:47:38 | INFO     | sync - Synced 302 rows to trn_voucher_zenalyst_private_limited
+2025-10-27 18:47:38 | INFO     | sync - Syncing table: trn_accounting_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:38 | INFO     | sync - No data returned for table trn_accounting_zenalyst_private_limited
+2025-10-27 18:47:38 | INFO     | sync - Syncing table: trn_inventory_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:38 | INFO     | sync - No data returned for table trn_inventory_zenalyst_private_limited
+2025-10-27 18:47:38 | INFO     | sync - Syncing table: trn_cost_centre_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:38 | INFO     | sync - No data returned for table trn_cost_centre_zenalyst_private_limited
+2025-10-27 18:47:38 | INFO     | sync - Syncing table: trn_bill_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:47:38 | INFO     | sync - No data returned for table trn_bill_zenalyst_private_limited
+2025-10-27 18:47:38 | INFO     | sync - Updated sync configuration
+2025-10-27 18:47:38 | INFO     | sync - Full sync completed successfully: {'success': True, 'mode': 'full', 'company': 'ZENALYST PRIVATE LIMITED', 'from_date': '2025-04-01', 'to_date': '2025-10-27', 'tables_synced': 11, 'total_rows': 538, 'duration_seconds': 1.65516, 'timestamp': '2025-10-27T18:47:38.999470'}
+2025-10-27 18:48:47 | INFO     | sync - Starting full sync (from: auto, to: auto, truncate: False)
+2025-10-27 18:48:47 | INFO     | sync - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:47 | INFO     | sync - Processing master tables...
+2025-10-27 18:48:47 | INFO     | sync - Syncing table: mst_group_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:47 | INFO     | sync - Using existing table mst_group_zenalyst_private_limited
+2025-10-27 18:48:47 | INFO     | sync - Synced 48 rows to mst_group_zenalyst_private_limited
+2025-10-27 18:48:47 | INFO     | sync - Syncing table: mst_ledger_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:48 | INFO     | sync - Using existing table mst_ledger_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | sync - Synced 155 rows to mst_ledger_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | sync - Syncing table: mst_vouchertype_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:48 | INFO     | sync - Using existing table mst_vouchertype_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | sync - Synced 27 rows to mst_vouchertype_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | sync - Syncing table: mst_stock_item_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:48 | INFO     | sync - Using existing table mst_stock_item_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | sync - Synced 3 rows to mst_stock_item_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | sync - Syncing table: mst_cost_category_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:48 | INFO     | sync - Using existing table mst_cost_category_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | sync - Synced 1 rows to mst_cost_category_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | sync - Syncing table: mst_cost_centre_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:48 | INFO     | sync - Using existing table mst_cost_centre_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | sync - Synced 2 rows to mst_cost_centre_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | sync - Processing transaction tables...
+2025-10-27 18:48:48 | INFO     | sync - Syncing table: trn_voucher_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:48 | INFO     | sync - Using existing table trn_voucher_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | sync - Synced 302 rows to trn_voucher_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | sync - Syncing table: trn_accounting_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:48 | INFO     | sync - No data returned for table trn_accounting_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | sync - Syncing table: trn_inventory_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:48 | INFO     | sync - No data returned for table trn_inventory_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | sync - Syncing table: trn_cost_centre_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:48 | INFO     | sync - No data returned for table trn_cost_centre_zenalyst_private_limited
+2025-10-27 18:48:48 | INFO     | sync - Syncing table: trn_bill_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:48:49 | INFO     | sync - No data returned for table trn_bill_zenalyst_private_limited
+2025-10-27 18:48:49 | INFO     | sync - Updated sync configuration
+2025-10-27 18:48:49 | INFO     | sync - Full sync completed successfully: {'success': True, 'mode': 'full', 'company': 'ZENALYST PRIVATE LIMITED', 'from_date': '2025-04-01', 'to_date': '2025-10-27', 'tables_synced': 11, 'total_rows': 538, 'duration_seconds': 1.168559, 'timestamp': '2025-10-27T18:48:49.022165'}
+2025-10-27 18:49:16 | INFO     | sync - Sync engine initialized
+2025-10-27 18:49:16 | INFO     | sync - Starting full sync (from: None, to: None, truncate: False)
+2025-10-27 18:49:16 | INFO     | sync - Syncing company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:16 | INFO     | sync - Processing master tables...
+2025-10-27 18:49:16 | INFO     | sync - Syncing table: mst_group_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:16 | INFO     | sync - Using existing table mst_group_zenalyst_private_limited
+2025-10-27 18:49:16 | INFO     | sync - Synced 48 rows to mst_group_zenalyst_private_limited
+2025-10-27 18:49:16 | INFO     | sync - Syncing table: mst_ledger_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:16 | INFO     | sync - Using existing table mst_ledger_zenalyst_private_limited
+2025-10-27 18:49:16 | INFO     | sync - Synced 155 rows to mst_ledger_zenalyst_private_limited
+2025-10-27 18:49:16 | INFO     | sync - Syncing table: mst_vouchertype_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:16 | INFO     | sync - Using existing table mst_vouchertype_zenalyst_private_limited
+2025-10-27 18:49:16 | INFO     | sync - Synced 27 rows to mst_vouchertype_zenalyst_private_limited
+2025-10-27 18:49:16 | INFO     | sync - Syncing table: mst_stock_item_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:16 | INFO     | sync - Using existing table mst_stock_item_zenalyst_private_limited
+2025-10-27 18:49:16 | INFO     | sync - Synced 3 rows to mst_stock_item_zenalyst_private_limited
+2025-10-27 18:49:16 | INFO     | sync - Syncing table: mst_cost_category_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:16 | INFO     | sync - Using existing table mst_cost_category_zenalyst_private_limited
+2025-10-27 18:49:17 | INFO     | sync - Synced 1 rows to mst_cost_category_zenalyst_private_limited
+2025-10-27 18:49:17 | INFO     | sync - Syncing table: mst_cost_centre_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:17 | INFO     | sync - Using existing table mst_cost_centre_zenalyst_private_limited
+2025-10-27 18:49:17 | INFO     | sync - Synced 2 rows to mst_cost_centre_zenalyst_private_limited
+2025-10-27 18:49:17 | INFO     | sync - Processing transaction tables...
+2025-10-27 18:49:17 | INFO     | sync - Syncing table: trn_voucher_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:17 | INFO     | sync - Using existing table trn_voucher_zenalyst_private_limited
+2025-10-27 18:49:17 | INFO     | sync - Synced 302 rows to trn_voucher_zenalyst_private_limited
+2025-10-27 18:49:17 | INFO     | sync - Syncing table: trn_accounting_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:17 | INFO     | sync - No data returned for table trn_accounting_zenalyst_private_limited
+2025-10-27 18:49:17 | INFO     | sync - Syncing table: trn_inventory_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:17 | INFO     | sync - No data returned for table trn_inventory_zenalyst_private_limited
+2025-10-27 18:49:17 | INFO     | sync - Syncing table: trn_cost_centre_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:17 | INFO     | sync - No data returned for table trn_cost_centre_zenalyst_private_limited
+2025-10-27 18:49:17 | INFO     | sync - Syncing table: trn_bill_zenalyst_private_limited for company: ZENALYST PRIVATE LIMITED
+2025-10-27 18:49:17 | INFO     | sync - No data returned for table trn_bill_zenalyst_private_limited
+2025-10-27 18:49:17 | INFO     | sync - Updated sync configuration
+2025-10-27 18:49:17 | INFO     | sync - Full sync completed successfully: {'success': True, 'mode': 'full', 'company': 'ZENALYST PRIVATE LIMITED', 'from_date': None, 'to_date': None, 'tables_synced': 11, 'total_rows': 538, 'duration_seconds': 1.077633, 'timestamp': '2025-10-27T18:49:17.688555'}
+2025-10-27 18:58:12 | INFO     | sync - Sync engine initialized
+2025-10-27 18:58:12 | INFO     | sync - Sync engine shutdown
+2025-10-27 19:01:56 | INFO     | sync - Sync engine initialized
+2025-10-27 19:01:56 | INFO     | sync - Syncing table: mst_group_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd
+2025-10-27 19:01:57 | INFO     | sync - No data returned for table mst_group_leo_metal_craft_pvt_ltd
+2025-10-27 19:01:57 | INFO     | sync - Sync engine shutdown
+2025-10-27 19:10:14 | INFO     | sync - Sync engine initialized
+2025-10-27 19:10:14 | INFO     | sync - Syncing table: mst_group_leo_metal_craft_pvt_ltd___from_1_apr_2016___from_1_apr_2017___from_1_apr_2018 for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:10:14 | INFO     | sync - Table mst_group_leo_metal_craft_pvt_ltd___from_1_apr_2016___from_1_apr_2017___from_1_apr_2018 does not exist, creating from CSV structure...
+2025-10-27 19:10:14 | ERROR    | sync - Error syncing table mst_group_leo_metal_craft_pvt_ltd___from_1_apr_2016___from_1_apr_2017___from_1_apr_2018: identifier too long
+DETAIL:  Identifier must be less than 64 characters.
+2025-10-27 19:10:14 | INFO     | sync - Sync engine shutdown
+2025-10-27 19:11:26 | INFO     | sync - Sync engine initialized
+2025-10-27 19:11:26 | INFO     | sync - Starting full sync (from: None, to: None, truncate: False)
+2025-10-27 19:11:26 | INFO     | sync - Syncing company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:26 | INFO     | sync - Processing master tables...
+2025-10-27 19:11:26 | INFO     | sync - Syncing table: mst_group_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:26 | INFO     | sync - Table mst_group_leo_metal_craft_pvt_ltd does not exist, creating from CSV structure...
+2025-10-27 19:11:26 | INFO     | sync - Synced 32 rows to mst_group_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:26 | INFO     | sync - Syncing table: mst_ledger_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:27 | INFO     | sync - Table mst_ledger_leo_metal_craft_pvt_ltd does not exist, creating from CSV structure...
+2025-10-27 19:11:27 | INFO     | sync - Synced 965 rows to mst_ledger_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:27 | INFO     | sync - Syncing table: mst_vouchertype_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:27 | INFO     | sync - Table mst_vouchertype_leo_metal_craft_pvt_ltd does not exist, creating from CSV structure...
+2025-10-27 19:11:27 | INFO     | sync - Synced 26 rows to mst_vouchertype_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:27 | INFO     | sync - Syncing table: mst_stock_item_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:27 | INFO     | sync - Table mst_stock_item_leo_metal_craft_pvt_ltd does not exist, creating from CSV structure...
+2025-10-27 19:11:27 | INFO     | sync - Synced 7 rows to mst_stock_item_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:27 | INFO     | sync - Syncing table: mst_cost_category_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:27 | INFO     | sync - Table mst_cost_category_leo_metal_craft_pvt_ltd does not exist, creating from CSV structure...
+2025-10-27 19:11:27 | INFO     | sync - Synced 1 rows to mst_cost_category_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:27 | INFO     | sync - Syncing table: mst_cost_centre_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:27 | INFO     | sync - No data returned for table mst_cost_centre_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:27 | INFO     | sync - Processing transaction tables...
+2025-10-27 19:11:27 | INFO     | sync - Syncing table: trn_voucher_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:27 | INFO     | sync - Table trn_voucher_leo_metal_craft_pvt_ltd does not exist, creating from CSV structure...
+2025-10-27 19:11:27 | INFO     | sync - Synced 1451 rows to trn_voucher_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:27 | INFO     | sync - Syncing table: trn_accounting_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:27 | INFO     | sync - No data returned for table trn_accounting_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:27 | INFO     | sync - Syncing table: trn_inventory_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:28 | INFO     | sync - No data returned for table trn_inventory_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:28 | INFO     | sync - Syncing table: trn_cost_centre_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:28 | INFO     | sync - No data returned for table trn_cost_centre_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:28 | INFO     | sync - Syncing table: trn_bill_leo_metal_craft_pvt_ltd for company: Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)
+2025-10-27 19:11:28 | INFO     | sync - No data returned for table trn_bill_leo_metal_craft_pvt_ltd
+2025-10-27 19:11:28 | INFO     | sync - Updated sync configuration
+2025-10-27 19:11:28 | INFO     | sync - Full sync completed successfully: {'success': True, 'mode': 'full', 'company': 'Leo Metal Craft Pvt Ltd - (From 1-Apr-2016) - (From 1-Apr-2017) - (from 1-Apr-2018)', 'from_date': None, 'to_date': None, 'tables_synced': 11, 'total_rows': 2482, 'duration_seconds': 1.854077, 'timestamp': '2025-10-27T19:11:28.552749'}
+2025-10-27 19:11:28 | INFO     | sync - Sync engine shutdown
+2025-10-27 20:05:43 | INFO     | sync - Sync engine initialized
+2025-10-29 15:37:45 | INFO     | sync - Sync engine shutdown
